@@ -18,7 +18,7 @@ goto fine
 ".venv\Scripts\python.exe" -X utf8 -u -m biologia.scarica_dati || goto errore
 :fine
 echo.
-echo Fatto. Da ora WikiAnimal funziona offline: avviala con avvia.bat
+echo Fatto. Da ora WikiFauna funziona offline: avviala con avvia.bat
 pause
 exit /b 0
 :errore

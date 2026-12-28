@@ -17,7 +17,7 @@ from collections import Counter
 
 from .config import CONFIG, DATI, DB_GREZZO
 
-AGENTE = "WikiAnimalOffline/0.1 (progetto personale, richieste sequenziali)"
+AGENTE = "WikiFaunaOffline/0.1 (progetto personale, richieste sequenziali)"
 VOCI_PER_BLOCCO = 50
 PAUSA = 1.0  # secondi tra i blocchi, per non superare i limiti di Wikipedia
 RE_REGNO = re.compile(r"\|\s*regno\s*=([^\n|}]*(?:\|[^\n\]|}]*\]\])?)", re.I)

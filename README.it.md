@@ -1,4 +1,4 @@
-# WikiAnimal
+# WikiFauna
 
 [English](README.md)
 
@@ -6,7 +6,7 @@ Albero delle parentele animali con una chat locale, che risponde solo con le voc
 questo PC e cita le fonti.
 Dopo la preparazione funziona senza internet, che serve solo per cercare altre specie e scaricare nuove foto.
 
-![L'albero, la chat e la card dell'animale di cui si parla](docs/wikianimal.jpg)
+![L'albero, la chat e la card dell'animale di cui si parla](docs/wikifauna.jpg)
 
 ## Schermate
 
@@ -38,9 +38,9 @@ La chat conosce 36.421 voci, l'albero parte da 1.010 specie. Per un animale che 
 dai dati offline, senza foto. «Aggiungi all'albero» lo salva nella raccolta; se manca internet, la foto si scarica in
 seguito dalla card.
 
-All'apertura WikiAnimal avvia Ollama, se è spento, e gli fa una domanda di prova per caricare il modello in memoria. Dopo
+All'apertura WikiFauna avvia Ollama, se è spento, e gli fa una domanda di prova per caricare il modello in memoria. Dopo
 15 minuti senza domande Ollama libera la memoria, quindi la domanda successiva è di nuovo più lenta. Chiudendo la finestra
-di WikiAnimal si chiude anche l'Ollama che ha avviato lei; se era già acceso, resta acceso. Servono Ollama installato e il
+di WikiFauna si chiude anche l'Ollama che ha avviato lei; se era già acceso, resta acceso. Servono Ollama installato e il
 modello `gemma4:e2b`. Se la memoria non basta, chiudi altri programmi. I messaggi di Ollama sono in `data/ollama.log`.
 
 ## Preparazione (una volta sola, con internet)
@@ -60,7 +60,7 @@ Per ricreare i dati da Wikipedia invece di scaricarli già pronti servono circa 
 .\prepara.bat --da-wikipedia
 ```
 
-Dopo una modifica a `pulisci.py` o `indicizza.py`, chiudi WikiAnimal e ricostruisci l'indice senza riscaricare nulla:
+Dopo una modifica a `pulisci.py` o `indicizza.py`, chiudi WikiFauna e ricostruisci l'indice senza riscaricare nulla:
 
 ```powershell
 .venv\Scripts\python.exe -X utf8 -m wikichat.indicizza --da-capo
@@ -96,7 +96,7 @@ nomina l'animale.
 ## Impostazioni (`config.json`)
 
 - `cartella_dati`: dove stanno i dati. Per spostarli su un altro disco, sposta la cartella e scrivi qui il percorso,
-  per esempio `D:/WikiAnimal/data`.
+  per esempio `D:/WikiFauna/data`.
 - `passaggi_nel_contesto`: quante fonti legge il modello. Più fonti, risposte più lente.
 - `modello_llm`, `porta`, `lunghezza_massima_risposta`.
 
@@ -120,6 +120,8 @@ nomina l'animale.
 ```
 
 ## Licenze
+
+WikiFauna è un progetto indipendente, non affiliato a Wikipedia o alla Wikimedia Foundation né approvato da loro.
 
 - Codice: MIT, vedi `LICENSE`.
 - Testi: autori di Wikipedia in italiano, CC BY-SA 4.0. Ogni voce rimanda alla pagina originale e ai suoi autori.

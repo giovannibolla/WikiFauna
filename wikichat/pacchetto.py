@@ -7,7 +7,7 @@ import zipfile
 
 from .config import DATI, DB_WIKI, RADICE
 
-LICENZE = """WikiAnimal data package
+LICENZE = """WikiFauna data package
 
 Texts (wiki.db, animali.json): Italian Wikipedia contributors, CC BY-SA 4.0
 https://creativecommons.org/licenses/by-sa/4.0/ - cleaned, split into passages and indexed.
@@ -28,7 +28,7 @@ def crediti(albero: dict) -> str:
 
 
 def main() -> None:
-    destinazione = RADICE / "release" / "wikianimal-dati.zip"
+    destinazione = RADICE / "release" / "wikifauna-dati.zip"
     destinazione.parent.mkdir(exist_ok=True)
     albero = json.loads((DATI / "animali.json").read_text(encoding="utf-8"))
     with zipfile.ZipFile(destinazione, "w", zipfile.ZIP_DEFLATED, compresslevel=6) as z:

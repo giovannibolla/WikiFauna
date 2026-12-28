@@ -1,11 +1,11 @@
-# WikiAnimal
+# WikiFauna
 
 [Italiano](README.it.md)
 
 An animal tree of life with a local AI chat that answers only from Italian Wikipedia and cites its sources.
 After setup it works offline. The interface and the content are in Italian.
 
-![The tree, the chat and the card of the animal being discussed](docs/wikianimal.jpg)
+![The tree, the chat and the card of the animal being discussed](docs/wikifauna.jpg)
 
 ## Features
 
@@ -71,6 +71,8 @@ The [Italian README](README.it.md) covers settings, rebuilding the data and test
 - Range and diet are inferred from the article text and can be imprecise.
 
 ## Licences
+
+WikiFauna is an independent project, not affiliated with or endorsed by Wikipedia or the Wikimedia Foundation.
 
 - Code: MIT, see `LICENSE`.
 - Texts: Italian Wikipedia contributors, CC BY-SA 4.0. Every article links to the original page and its authors.

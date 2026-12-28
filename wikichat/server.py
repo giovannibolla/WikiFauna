@@ -140,7 +140,7 @@ def main() -> None:
         indice_aperto.set()
         threading.Thread(target=motore.cerca, args=(DOMANDA_DI_PROVA,), daemon=True).start()  # scalda anche la ricerca
         indirizzo = f"http://127.0.0.1:{CONFIG['porta']}"
-        print(f"WikiAnimal e' pronta su {indirizzo}  (Ctrl+C per chiudere)", flush=True)
+        print(f"WikiFauna e' pronta su {indirizzo}  (Ctrl+C per chiudere)", flush=True)
         if "--senza-browser" not in sys.argv:
             threading.Timer(1, webbrowser.open, [indirizzo]).start()
         uvicorn.run(crea_app(motore, avvio), host="127.0.0.1", port=CONFIG["porta"], log_level="warning",

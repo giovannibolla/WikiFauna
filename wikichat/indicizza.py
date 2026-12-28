@@ -89,7 +89,7 @@ def fase_testi() -> None:
         try:
             os.replace(DB_WIKI, DB_WIKI)  # fallisce subito, e non alla fine, se la chat tiene aperto l'indice
         except PermissionError:
-            sys.exit("L'indice e' in uso: chiudi WikiAnimal e rilancia.")
+            sys.exit("L'indice e' in uso: chiudi WikiFauna e rilancia.")
     provvisorio = DB_WIKI.with_suffix(".parziale")
     provvisorio.unlink(missing_ok=True)
     grezzo = sqlite3.connect(DB_GREZZO)

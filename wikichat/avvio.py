@@ -42,7 +42,7 @@ def comando() -> str | None:
 def lancia(programma: str) -> subprocess.Popen:
     """Avvia il solo motore. L'app con l'icona, appena aperta, puo' chiudersi per minuti ad installare un aggiornamento.
 
-    Resta nella console di WikiAnimal: chiudendo la finestra si chiude anche lui."""
+    Resta nella console di WikiFauna: chiudendo la finestra si chiude anche lui."""
     indirizzo = urlsplit(CONFIG["ollama_url"])
     ambiente = {**os.environ, "OLLAMA_HOST": f"{indirizzo.hostname}:{indirizzo.port or 80}"}
     senza_console = sys.platform == "win32" and not ctypes.windll.kernel32.GetConsoleWindow()
@@ -64,7 +64,7 @@ def si_sta_aggiornando() -> bool:
 
 
 class Interrotto(llm.ErroreLLM):
-    """L'avvio non serve piu': domanda fermata o WikiAnimal in chiusura."""
+    """L'avvio non serve piu': domanda fermata o WikiFauna in chiusura."""
 
 
 class Avvio:
@@ -72,7 +72,7 @@ class Avvio:
         self.fase = ""          # come procede l'avvio di Ollama, vuota se non e' in corso
         self.scaldando = False  # il modello si sta caricando
         self.errore = ""        # perche' Ollama non e' partito
-        self.processo: subprocess.Popen | None = None  # solo se Ollama l'ha avviato WikiAnimal
+        self.processo: subprocess.Popen | None = None  # solo se Ollama l'ha avviato WikiFauna
         self._in_chiusura = False
         self._falliti = 0
         self._blocco = threading.Lock()  # un avvio alla volta: resta preso per tutta l'attesa
@@ -128,14 +128,14 @@ class Avvio:
             raise llm.ErroreLLM("Ollama non è installato su questo PC.")
         with self._lancio:
             if self._in_chiusura:
-                raise Interrotto("WikiAnimal si sta chiudendo.")
+                raise Interrotto("WikiFauna si sta chiudendo.")
             try:
                 self.processo = lancia(programma)
             except OSError as e:
                 raise llm.ErroreLLM("Non riesco ad avviare Ollama. Prova ad aprirlo dal menu Start.") from e
 
     def chiudi(self) -> None:
-        """Chiude Ollama solo se l'ha avviato WikiAnimal, e impedisce a domande rimaste in sospeso di riaccenderlo."""
+        """Chiude Ollama solo se l'ha avviato WikiFauna, e impedisce a domande rimaste in sospeso di riaccenderlo."""
         with self._lancio:
             self._in_chiusura = True
         if self.processo is None:

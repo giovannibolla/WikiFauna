@@ -16,7 +16,7 @@ FILE_MODELLO = {
     "tokenizer.json": "fa685fc160bbdbab64058d4fc91b60e62d207e8dc60b9af5c002c5ab946ded00",
     "model_optimized.onnx": "634d0f66c29dc934c8fa72b8a4fe91dd4d420a22f1d82a241058d4316e659a99",
 }
-PACCHETTO = "https://github.com/giovannibolla/WikiAnimal/releases/download/dati-1/wikianimal-dati.zip"
+PACCHETTO = "https://github.com/giovannibolla/WikiFauna/releases/download/dati-1/wikifauna-dati.zip"
 IMPRONTA_PACCHETTO = "38055f1ff9515a9536330ea3df6417d56239e631f54aa6bd65670cef20329bb4"
 ESSENZIALI = ("wiki.db", "animali.json", "img")
 
@@ -61,7 +61,7 @@ def installa_dati(pacchetto: Path | None = None) -> None:
     """Aggiunge solo cio' che manca: le specie aggiunte da chi usa l'app non vengono mai sovrascritte."""
     if all((DATI / x).exists() for x in ESSENZIALI):
         return
-    scaricato = DATI / "wikianimal-dati.zip"
+    scaricato = DATI / "wikifauna-dati.zip"
     if pacchetto is None:
         if not scaricato.exists():
             scarica(PACCHETTO, scaricato, IMPRONTA_PACCHETTO)
