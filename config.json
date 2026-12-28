@@ -1,0 +1,13 @@
+{
+  "cartella_dati": "data",
+  "cartella_modello_ricerca": "models/minilm",
+  "lingua": "it",
+  "template": "Template:Tassobox",
+  "regno": "Animalia",
+  "ollama_url": "http://127.0.0.1:11434",
+  "modello_llm": "gemma4:e2b",
+  "porta": 8766,
+  "passaggi_nel_contesto": 5,
+  "finestra_contesto": 3072,
+  "lunghezza_massima_risposta": 600
+}

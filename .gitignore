@@ -1,0 +1,6 @@
+.venv/
+data/
+models/
+release/
+__pycache__/
+.pytest_cache/

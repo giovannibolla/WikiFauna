@@ -1,0 +1,44 @@
+/* Finestra della chat: in basso a sinistra sull'albero, sopra il suo pulsante. I colori sono i temi di style.css. */
+.chat { position: absolute; left: 16px; bottom: 16px; z-index: 15; display: flex; flex-direction: column;
+  width: 380px; max-width: calc(100% - 32px); height: min(560px, calc(100% - 32px));
+  background: var(--piano); border: 1px solid var(--bordo); border-radius: 12px; box-shadow: var(--ombra); overflow: hidden; }
+.chat header { display: flex; align-items: center; gap: 12px; padding: 8px 8px 8px 16px; border-bottom: 1px solid var(--bordo); }
+.chat h2 { flex: 1; margin: 0; font-size: 16px; font-weight: 650; }
+.chat header .quadro { border-color: transparent; }
+#chat-stato { margin: 0; padding: 8px 16px; background: var(--tenue); font-size: 14px; }
+.messaggi { flex: 1; min-height: 0; overflow-y: auto; padding: 4px 16px 16px; outline-offset: -2px; }
+#chat-vuota { margin: 16px 0; color: var(--smorzato); }
+.messaggi .domanda { margin: 20px 0 8px; font-size: 15px; font-weight: 600; line-height: 1.45; white-space: pre-wrap; text-wrap: wrap; overflow-wrap: anywhere; }
+.risposta { overflow-wrap: anywhere; }
+.risposta p, .risposta ul, .risposta ol { margin: 0 0 10px; }
+.risposta ul, .risposta ol { padding-left: 22px; }
+.attesa { color: var(--smorzato); }
+.chat .errore { color: var(--accento); }
+.gruppo { white-space: nowrap; margin-left: 3px; }
+.cita { margin: 0 1px; padding: 0 6px; border: 0; border-radius: 4px; background: var(--tenue); color: var(--secondo);
+  font-size: 13px; font-weight: 600; line-height: 1.5; font-variant-numeric: tabular-nums; }
+.cita:hover { background: var(--secondo); color: var(--piano); }
+.risposta .fonti { list-style: none; margin: 12px 0 0; padding: 8px 0 0; border-top: 1px solid var(--bordo); font-size: 14px; }
+.fonti button { display: flex; gap: 10px; width: 100%; padding: 4px; border: 0; border-radius: 4px; background: none; text-align: left; }
+.fonti button:hover { background: var(--tenue); }
+.fonti .numero { color: var(--secondo); font-weight: 600; font-variant-numeric: tabular-nums; }
+.fonti .sezione { color: var(--smorzato); }
+.card-citate { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+.card-citate .tasto { max-width: 100%; height: 32px; overflow: hidden; text-overflow: ellipsis; font-size: 14px; }
+#chat-modulo { display: flex; align-items: flex-end; gap: 8px; padding: 10px 12px 12px; border-top: 1px solid var(--bordo); }
+#chat-domanda { flex: 1; min-width: 0; min-height: 36px; max-height: 120px; padding: 6px 12px; resize: none; font: inherit; color: inherit;
+  background: var(--fondo); border: 1px solid var(--bordo); border-radius: 8px; }
+#chat-domanda::placeholder { color: var(--smorzato); opacity: 1; }
+.nascosto { position: absolute; width: 1px; height: 1px; margin: 0; overflow: hidden; clip-path: inset(50%); }
+
+/* Voce completa nella linguetta Fonte */
+#fonte { outline-offset: -2px; }
+.voce h4 { margin: 18px 0 6px; font-size: 15px; font-weight: 600; }
+.voce p { overflow-wrap: anywhere; }
+.voce .citato { background: var(--accento-tenue); box-shadow: 0 0 0 3px var(--accento-tenue); border-radius: 2px; }
+.voce .licenza { margin-top: 28px; padding-top: 12px; border-top: 1px solid var(--bordo); }
+
+@media (max-width: 760px) {
+  .chat { inset: 8px; width: auto; max-width: none; height: auto; z-index: 25; }
+  #chat-domanda { font-size: 16px; }
+}
