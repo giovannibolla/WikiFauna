@@ -6,6 +6,26 @@ Albero delle parentele animali con una chat locale, che risponde solo con le voc
 questo PC e cita le fonti.
 Dopo la preparazione funziona senza internet, che serve solo per cercare altre specie e scaricare nuove foto.
 
+![L'albero, la chat e la card dell'animale di cui si parla](docs/wikianimal.jpg)
+
+## Schermate
+
+**Ogni risposta si può controllare.** Cliccando una citazione la voce intera si apre sul passaggio usato.
+
+![Risposta sulla velocità del ghepardo con il passaggio citato evidenziato nella voce](docs/fonte.jpg)
+
+**Confronto tra due animali**, per vedere dove si separano i rami: tursiope e squalo bianco hanno in comune solo il phylum.
+
+![Confronto tra tursiope e grande squalo bianco](docs/confronto.jpg)
+
+**Quiz** per gruppo, parentele o stato di conservazione.
+
+![Domanda del quiz: quale foto mostra lo sparviere](docs/quiz.jpg)
+
+**Tre temi**: originale, nero e bianco.
+
+![Tema nero con la card della volpe rossa e il suo ramo nell'albero](docs/tema-nero.jpg)
+
 ## Uso
 
 1. Fai doppio clic su `avvia.bat`: l'albero si apre nel browser.
@@ -104,4 +124,5 @@ nomina l'animale.
 - Codice: MIT, vedi `LICENSE`.
 - Testi: autori di Wikipedia in italiano, CC BY-SA 4.0. Ogni voce rimanda alla pagina originale e ai suoi autori.
 - Foto: Wikimedia Commons. Autore e licenza di ciascuna sono nella card e, nel pacchetto dati, in `CREDITI-FOTO.csv`.
+- Foto principali nelle schermate: leone: [Giles Laurent](https://commons.wikimedia.org/wiki/File:002_The_lion_king_Snyggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg), CC BY-SA 4.0; volpe rossa: [Airwolfhound from Hertfordshire, UK](https://commons.wikimedia.org/wiki/File:Fox_-_British_Wildlife_Centre_%2817429406401%29.jpg), CC BY-SA 2.0; pinguino minore blu: [Takver (www.takver.com)](https://commons.wikimedia.org/wiki/File:Eudyptula_minor_Melbourne.jpg), CC BY-SA 3.0; fagiano: [Lukasz Lukasik](https://commons.wikimedia.org/wiki/File:Phasianus_colchicus_2_tom_%28Lukasz_Lukasik%29.jpg), CC BY-SA 3.0; sparviere: [Charles J. Sharp](https://commons.wikimedia.org/wiki/File:Eurasian_sparrowhawk_%28Accipiter_nisus_nisus%29_male.jpg), CC BY-SA 4.0; tucano: [Charles J. Sharp](https://commons.wikimedia.org/wiki/File:Toco_toucan_%28Ramphastos_toco%29_adult.JPG), CC BY-SA 4.0.
 - Modello di ricerca: `paraphrase-multilingual-MiniLM-L12-v2`, Apache 2.0, scaricato da Hugging Face.

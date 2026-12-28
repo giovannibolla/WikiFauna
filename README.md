@@ -17,6 +17,24 @@ After setup it works offline. The interface and the content are in Italian.
 
 Internet is only needed for setup, for searching new species on Wikipedia and for downloading their photos.
 
+## Screenshots
+
+**Every answer can be checked.** Click a citation and the full article opens at the passage that was used.
+
+![Cheetah speed answer with the cited passage highlighted in the article](docs/fonte.jpg)
+
+**Compare two animals** to see where their branches split: a dolphin and a great white shark share only the phylum.
+
+![Comparison between a bottlenose dolphin and a great white shark](docs/confronto.jpg)
+
+**Quiz** by group, relationships or conservation status.
+
+![Quiz question asking which photo shows a sparrowhawk](docs/quiz.jpg)
+
+**Three themes**: original, black and white.
+
+![Black theme with the red fox card and its branch in the tree](docs/tema-nero.jpg)
+
 ## Setup (Windows)
 
 1. Install Python 3.12 and [Ollama](https://ollama.com/download), then get the chat model:
@@ -57,5 +75,6 @@ The [Italian README](README.it.md) covers settings, rebuilding the data and test
 - Code: MIT, see `LICENSE`.
 - Texts: Italian Wikipedia contributors, CC BY-SA 4.0. Every article links to the original page and its authors.
 - Photos: Wikimedia Commons. Author and licence of each one are shown in its card and listed in `CREDITI-FOTO.csv` in the
-  data package. The screenshot includes the lion photo by Giles Laurent, CC BY-SA 4.0.
+  data package.
+- Main photos in the screenshots: lion: [Giles Laurent](https://commons.wikimedia.org/wiki/File:002_The_lion_king_Snyggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg), CC BY-SA 4.0; red fox: [Airwolfhound from Hertfordshire, UK](https://commons.wikimedia.org/wiki/File:Fox_-_British_Wildlife_Centre_%2817429406401%29.jpg), CC BY-SA 2.0; little penguin: [Takver (www.takver.com)](https://commons.wikimedia.org/wiki/File:Eudyptula_minor_Melbourne.jpg), CC BY-SA 3.0; pheasant: [Lukasz Lukasik](https://commons.wikimedia.org/wiki/File:Phasianus_colchicus_2_tom_%28Lukasz_Lukasik%29.jpg), CC BY-SA 3.0; sparrowhawk: [Charles J. Sharp](https://commons.wikimedia.org/wiki/File:Eurasian_sparrowhawk_%28Accipiter_nisus_nisus%29_male.jpg), CC BY-SA 4.0; toucan: [Charles J. Sharp](https://commons.wikimedia.org/wiki/File:Toco_toucan_%28Ramphastos_toco%29_adult.JPG), CC BY-SA 4.0.
 - Search model: `paraphrase-multilingual-MiniLM-L12-v2`, Apache 2.0, downloaded from Hugging Face.
