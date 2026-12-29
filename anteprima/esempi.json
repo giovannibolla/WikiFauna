@@ -1,0 +1,878 @@
+[
+ {
+  "domanda": "Come caccia il leone?",
+  "testo": "La caccia è svolta principalmente dalle femmine, che cooperano per abbattere grandi prede, in particolare ungulati. I maschi si nutrono spesso delle prede catturate dal branco [1]. Le possibilità di successo aumentano quando i leoni si riuniscono in gruppo, specialmente quando le dimensioni della preda superano quelle del predatore [2]. In alcune aree, i leoni si nutrono prevalentemente di bufali e bovini domestici, e in rari casi anche di dromedari [5].",
+  "fonti": [
+   {
+    "id": 5493,
+    "voce": 93056,
+    "sezione": "",
+    "testo": "La caccia è svolta principalmente dalle femmine, che cooperano per abbattere grandi prede, soprattutto ungulati. I maschi si nutrono spesso delle prede catturate dal branco. In quanto predatore apicale, il leone non ha predatori naturali, sebbene possa entrare in competizione con altri grandi carnivori. Generalmente, evita l'uomo, ma sono documentati rari casi di leoni \"mangiatori di uomini\".",
+    "titolo": "Panthera leo",
+    "nome": "Leone"
+   },
+   {
+    "id": 5540,
+    "voce": 93056,
+    "sezione": "Caccia",
+    "testo": "Per questo motivo le possibilità di successo sono molto più alte quando esse si riuniscono in gruppo per la caccia. In particolare questo è vero quando le dimensioni della preda superano quelle del predatore. Il lavoro di gruppo consente inoltre di proteggere il pasto dalle mire di altri predatori quali le iene, che raggiungono rapidamente i luoghi di caccia percorrendo anche decine di chilometri attirate dal volo degli avvoltoi al di sopra degli spazi aperti della savana.",
+    "titolo": "Panthera leo",
+    "nome": "Leone"
+   },
+   {
+    "id": 5488,
+    "voce": 93056,
+    "sezione": "",
+    "testo": "Il leone (Panthera leo (Linnaeus, 1758)) è un mammifero carnivoro appartenente alla famiglia Felidae.\nDopo la tigre, è il più grande dei cinque grandi felini del genere Panthera, con alcuni maschi che possono superare i 250 kg di peso. Attualmente, vive quasi esclusivamente nell'Africa subsahariana; il continuo degrado dell'habitat e il bracconaggio lo rendono una specie vulnerabile secondo la IUCN, con un calo della popolazione stimato tra il 30 e il 50% negli ultimi vent'anni.",
+    "titolo": "Panthera leo",
+    "nome": "Leone"
+   },
+   {
+    "id": 33133,
+    "voce": 655506,
+    "sezione": "",
+    "testo": "Il leone americano (Panthera leo atrox Leidy, 1853), noto anche come leone nordamericano o leone delle caverne americano, è un felide estinto conosciuto per i fossili ritrovati. Vissuto nel Pleistocene, era originario nel Nord America, successivamente migrato anche nel Sud America nel corso del Grande scambio americano.\nÈ da considerarsi uno dei più grandi felini mai esistiti, nonché il più grande leone della storia, leggermente più grande anche del leone delle caverne primitivo del Pleistocene inferiore e medio (Panthera leo fossilis); in confronto alle attuali sottospecie viventi di leone, aveva delle dimensioni e un peso di circa il 25% superiore.",
+    "titolo": "Panthera leo atrox",
+    "nome": "Leone americano"
+   },
+   {
+    "id": 276928,
+    "voce": 10531383,
+    "sezione": "Caccia e dieta",
+    "testo": "Al di fuori dell'area protetta, dove le prede selvatiche sono assenti, i leoni si nutrono prevalentemente di bufali e bovini domestici, e in casi più rari anche di dromedari (Camelus dromedarius). Le prede vengono abbattute in genere a meno di 100 metri dai punti d'acqua, con attacchi a corto raggio e successivo trascinamento della carcassa in coperture vegetali fitte.",
+    "titolo": "Panthera leo leo",
+    "nome": "Leone settentrionale"
+   }
+  ],
+  "carte": [
+   {
+    "voce": 93056,
+    "titolo": "Panthera leo",
+    "nome": "Leone",
+    "url": "https://it.wikipedia.org/wiki/Panthera_leo"
+   },
+   {
+    "voce": 10531383,
+    "titolo": "Panthera leo leo",
+    "nome": "Leone settentrionale",
+    "url": "https://it.wikipedia.org/wiki/Panthera_leo_leo"
+   }
+  ],
+  "troncata": false,
+  "secondi": 28
+ },
+ {
+  "domanda": "Quanto corre veloce il ghepardo?",
+  "testo": "La velocità massima raggiunta dal ghepardo è di 93 km/h, secondo misurazioni del 2013 effettuate con tecnologia più sofisticata [2]. Questa velocità è stata raggiunta grazie a caratteristiche come le unghie e la pianta delle zampe che consentono una presa salda, e alle scapole flessibili che minimizzano la resistenza al movimento [3].",
+  "fonti": [
+   {
+    "id": 5123,
+    "voce": 91041,
+    "sezione": "",
+    "testo": "Il ghepardo (Acinonyx jubatus (Schreber, 1775)) è un mammifero carnivoro appartenente alla famiglia dei felidi. È l'unica specie vivente del genere Acinonyx, nonché l'animale terrestre più veloce al mondo.",
+    "titolo": "Acinonyx jubatus",
+    "nome": "Ghepardo"
+   },
+   {
+    "id": 5131,
+    "voce": 91041,
+    "sezione": "Caratteristiche principali",
+    "testo": "Sino agli anni 2000, sulla base di misurazioni degli anni '50, si credeva che la velocità oscillasse tra i 110 e i 120 km/h. Misurazioni del 2013, effettuate con tecnologia più sofisticata che adopera collari satellitari con uno scarto di mezzo metro, hanno registrato su oltre 370 ghepardi selvatici presi in esame che la velocità massima raggiunta è di 93 km/h, mettendo pertanto in dubbio il record di 115,2 km/h, cronometrato con tecnologie del 1959. La velocità è simile a quella di alcune delle sue prede, come lo springbok, che si attesta sui 88 km/h.",
+    "titolo": "Acinonyx jubatus",
+    "nome": "Ghepardo"
+   },
+   {
+    "id": 5166,
+    "voce": 91041,
+    "sezione": "Alimentazione",
+    "testo": "Le unghie e la pianta delle zampe consentono una presa salda sul terreno anche qualora il ghepardo sia costretto a scartare bruscamente durante la corsa, mentre le scapole flessibili minimizzano la resistenza al movimento in avanti data dall'appoggio delle zampe anteriori al suolo durante ogni falcata. Così facendo, il ghepardo raggiunge i 93 km/h, con un'ottima accelerazione che lo porta alla velocità massima in circa tre secondi.) Una volta agganciato l'obiettivo, l'animale si concentra su di esso, ignorando del tutto altre eventuali prede che gli si vengono a trovare vicino durante l'inseguimento.",
+    "titolo": "Acinonyx jubatus",
+    "nome": "Ghepardo"
+   },
+   {
+    "id": 257123,
+    "voce": 8685636,
+    "sezione": "Adattamenti alla corsa",
+    "testo": "La struttura corporea del ghepardo riflette un elevato grado di specializzazione per l'inseguimento di prede veloci in ambienti aperti. La colonna vertebrale particolarmente flessibile permette un'ampia estensione e flessione del corpo durante il galoppo, aumentando la lunghezza della falcata. Gli arti allungati e la muscolatura sviluppata favoriscono l'accelerazione, mentre la coda contribuisce alla stabilità e ai rapidi cambiamenti di direzione. Questi adattamenti, comuni alla specie nel suo complesso, consentono al ghepardo di raggiungere velocità eccezionali per brevi intervalli, ma comportano anche un notevole dispendio energetico.",
+    "titolo": "Acinonyx jubatus soemmeringii",
+    "nome": "Ghepardo dell'Africa nord-orientale"
+   },
+   {
+    "id": 15834,
+    "voce": 328953,
+    "sezione": "La controversa ipotesi della corsa agli armamenti evolutiva",
+    "testo": "Kort confrontarono le proporzioni delle ossa della caviglia delle antilocapre moderne con quelle degli antilocapridi miocenici, per stabilire se gli adattamenti alla corsa si fossero sviluppati gradualmente oppure fossero comparsi nelle prime fasi dell'evoluzione della famiglia. Lo studio si basava sull'ipotesi che le ossa della caviglia relativamente corte rappresentassero un adattamento alla corsa ad alta velocità negli artiodattili degli ambienti aperti, come le antilocapre. Gli autori non rilevarono differenze significative nelle proporzioni delle ossa della caviglia tra le antilocapre moderne e i loro antichi parenti miocenici.",
+    "titolo": "Miracinonyx",
+    "nome": "Miracinonyx"
+   }
+  ],
+  "carte": [
+   {
+    "voce": 91041,
+    "titolo": "Acinonyx jubatus",
+    "nome": "Ghepardo",
+    "url": "https://it.wikipedia.org/wiki/Acinonyx_jubatus"
+   }
+  ],
+  "troncata": false,
+  "secondi": 20
+ },
+ {
+  "domanda": "Quanto vive un elefante africano?",
+  "testo": "Gli elefanti africani vivono mediamente 70-75 anni, e in almeno un caso noto, un individuo ha superato gli 80 anni [4].",
+  "fonti": [
+   {
+    "id": 43159,
+    "voce": 871287,
+    "sezione": "Conservazione",
+    "testo": "D'altro canto, le perdite nel conflitto uomo-elefante non sono riscontrate solo dalla parte dei proboscidati. Le due specie di elefante africano infatti, insieme a quello asiatico, uccidono in media 500 persone ogni anno.",
+    "titolo": "Loxodonta",
+    "nome": "Elefanti africani"
+   },
+   {
+    "id": 43153,
+    "voce": 871287,
+    "sezione": "",
+    "testo": "Gli elefanti africani (Loxodonta) sono un genere di mammiferi appartenenti alla famiglia Elephantidae.\nComprendono due specie, l'elefante africano di savana (Loxodonta africana) e l'elefante africano di foresta (Loxodonta cyclotis). La specie asiatica, invece, fa parte del genere Elephas (Elephas maximus).",
+    "titolo": "Loxodonta",
+    "nome": "Elefanti africani"
+   },
+   {
+    "id": 43157,
+    "voce": 871287,
+    "sezione": "Tassonomia",
+    "testo": "Altre due specie fossili, sempre africane ma vissute nel Pleistocene, sono Loxodonta atlantica e Loxodonta exoptata. Si vocifera, inoltre, della presenza di elefanti nani nelle profonde foreste del Congo, ai quali è stato persino dato un nome scientifico (Loxodonta pumilio). Prove certe dell'esistenza di questa specie, però, non sono mai state portate.\nAnche se comunemente si ritiene che il nome di questo genere sia stato dato da Georges Cuvier nel 1825, il grande anatomista francese descrisse gli elefanti africani con il termine Loxodonte. Fu due anni dopo, invece, che un autore anonimo lo rese latinizzato in Loxodonta; il codice ICZN, quindi, riconosce quest'ultimo termine come avente la priorità.",
+    "titolo": "Loxodonta",
+    "nome": "Elefanti africani"
+   },
+   {
+    "id": 18241,
+    "voce": 377373,
+    "sezione": "Riproduzione",
+    "testo": "Dopo questo periodo, le madri respingono i cuccioli maschi più frequentemente rispetto alle femmine. In caso di allontanamento momentaneo o di morte della madre il cucciolo viene preso in consegna da altre femmine del branco.\nL'elefante è un animale notoriamente molto longevo; vive mediamente 70-75 anni; in almeno un caso noto un individuo ha superato gli 80 anni. La durata della sua generazione è di circa 25 anni.",
+    "titolo": "Loxodonta africana",
+    "nome": "Elefante africano di savana"
+   },
+   {
+    "id": 18240,
+    "voce": 377373,
+    "sezione": "Riproduzione",
+    "testo": "Si pensa che ciò prevenga che l'odore della placenta attiri i predatori. I cuccioli nati in cattività pesano tra i 100 e i 120 kg (220 e 260 libbre) alla nascita e aumentano di circa 0,5 kg (1,1 libbre) al giorno. Le femmine allattano i propri cuccioli per circa 4,8 anni. Durante i primi tre mesi di vita i cuccioli si nutrono esclusivamente del latte materno. Successivamente, iniziano a nutrirsi in modo indipendente e aumentano lentamente il tempo trascorso a nutrirsi fino a quando non hanno due anni. Durante i primi tre anni, i cuccioli maschi trascorrono più tempo a succhiare e crescono più velocemente delle femmine.",
+    "titolo": "Loxodonta africana",
+    "nome": "Elefante africano di savana"
+   }
+  ],
+  "carte": [
+   {
+    "voce": 871287,
+    "titolo": "Loxodonta",
+    "nome": "Elefanti africani",
+    "url": "https://it.wikipedia.org/wiki/Loxodonta"
+   },
+   {
+    "voce": 377373,
+    "titolo": "Loxodonta africana",
+    "nome": "Elefante africano di savana",
+    "url": "https://it.wikipedia.org/wiki/Loxodonta_africana"
+   }
+  ],
+  "troncata": false,
+  "secondi": 8
+ },
+ {
+  "domanda": "Cosa mangia il lupo?",
+  "testo": "Il lupo grigio è un predatore opportunista che si nutre di ciò che trova nell'ambiente, specializzato nella caccia a individui vulnerabili di grandi ungulati [2]. In Eurasia, la dieta include ungulati selvatici come alci, cervi nobili, caprioli, camosci d'Abruzzo e cinghiali, oltre a renne, argali, mufloni, bisonti europei, saighe, stambecchi, camosci, egagri, daini e moschidi [2]. Oltre alla carne, i lupi consumano frutta e vegetali come bacche dei sorbi e dei mughetti, mirtilli, morelle, mele e pere, e possono danneggiare i raccolti di meloni in estate [3]. Frequentano anche discariche per nutrirsi di avanzi [3].",
+  "fonti": [
+   {
+    "id": 2030,
+    "voce": 52905,
+    "sezione": "",
+    "testo": "Il lupo grigio (Canis lupus Linnaeus, 1758), noto anche come lupo comune o semplicemente lupo, è un canide lupino presente nelle zone remote del Nord America e dell'Eurasia. È il più grande della sua famiglia, con un peso medio di 43-45 kg per i maschi e 36-38.5 kg per le femmine. Oltre che per le dimensioni, il lupo grigio si distingue dagli altri membri del genere Canis per il muso e le orecchie meno appuntite. Il suo mantello invernale è lungo e folto, prevalentemente grigio variegato, ma alcuni esemplari possono presentare colorazioni bianche, rosse, brune o nere.",
+    "titolo": "Canis lupus",
+    "nome": "Lupo grigio"
+   },
+   {
+    "id": 2097,
+    "voce": 52905,
+    "sezione": "Dieta",
+    "testo": "Il lupo grigio è un predatore opportunista ovvero si ciba di quello che trova nel suo ambiente, specializzato nella caccia a individui vulnerabili di grandi ungulati. In Eurasia, molti lupi sono costretti a nutrirsi di bestiame e rifiuti, soprattutto nelle aree con una forte presenza umana. Tuttavia, in Russia, Italia e nelle zone montuose dell'Europa orientale, gli ungulati selvatici come alci, cervi nobili, caprioli, camosci d'Abruzzo e cinghiali rappresentano ancora una parte fondamentale della dieta. Altre prede comuni in Eurasia includono renne, argali, mufloni, bisonti europei, saighe, stambecchi, camosci, egagri, daini e moschidi.",
+    "titolo": "Canis lupus",
+    "nome": "Lupo grigio"
+   },
+   {
+    "id": 2101,
+    "voce": 52905,
+    "sezione": "Dieta",
+    "testo": "Oltre alla carne, i lupi integrano la loro alimentazione con frutta e vegetali. Consumano volentieri le bacche dei sorbi e dei mughetti, così come mirtilli, morelle, mele e pere. Durante l'estate, possono persino danneggiare i raccolti di meloni. Un lupo ben nutrito immagazzina grasso sotto la pelle, attorno a cuore, intestini, reni e nel midollo osseo. La digestione avviene in poche ore, il che permette ai lupi di nutrirsi più volte al giorno, soprattutto quando il cibo è abbondante.\nFrequentano anche discariche, nutrendosi di avanzi.",
+    "titolo": "Canis lupus",
+    "nome": "Lupo grigio"
+   },
+   {
+    "id": 29584,
+    "voce": 615485,
+    "sezione": "Il wolf event eurasiatico",
+    "testo": "I lupi furono inizialmente concorrenti con le iene macchiate per il ruolo di predatore alfa nell'Eurasia, evitando le prede grandi predilette dalle iene a favore di ungulati più piccoli come i camosci e i cervi. Presero il sopravvento durante i cambiamenti climatici dell'Ultimo massimo glaciale, che risultò nell'estinzione delle iene, apparentemente svantaggiati in ambienti caratterizzati da frequenti innevamenti.\nIn Italia, i reperti fossili di lupo più antichi provengono da un sito di La Polledrara di Cecanibbio, a 20 km nord-ovest da Roma, e risalgono dai 340-320.000 di anni fa.",
+    "titolo": "Canis",
+    "nome": "Lupi"
+   },
+   {
+    "id": 29571,
+    "voce": 615485,
+    "sezione": "Ecologia",
+    "testo": "Con l'eccezione di C. simensis, che è un predatore specializzato di roditori afroalpini, la maggior parte del genere consiste di specie con diete onnivore che includono invertebrati, anfibi, lucertole, serpenti, uccelli e piccoli mammiferi come i roditori, i lagomorfi e i giovani ungulati. C. lupus, il più grande del genere, si specializza generalmente nella caccia ad individui vulnerabili di grossi ungulati come le renne, gli alci e i bisonti, mentre l'estinto C. dirus cacciava i cammelli, i cavalli, i bradipi terrestri e i mammut. Gli esemplari adulti tendono a non avere predatori abituali o concorrenti seri tranne specie dello stesso genere più grandi e i felidi di taglia grossa.",
+    "titolo": "Canis",
+    "nome": "Lupi"
+   }
+  ],
+  "carte": [
+   {
+    "voce": 52905,
+    "titolo": "Canis lupus",
+    "nome": "Lupo grigio",
+    "url": "https://it.wikipedia.org/wiki/Canis_lupus"
+   }
+  ],
+  "troncata": false,
+  "secondi": 21
+ },
+ {
+  "domanda": "Come cambia colore il camaleonte?",
+  "testo": "Il cambiamento di colore dei camaleonti è dovuto a strati di cellule specializzate sotto la pelle trasparente [2]. Le cellule nello strato superiore contengono pigmenti gialli e verdi, mentre quelle dello strato inferiore contengono una sostanza cristallina colorata chiamata guanina, che riflette la luce blu o bianca [2]. Le cromatofore gialle, in combinazione con la luce blu riflessa, producono un colore verde [2]. Un terzo strato di cellule melanofore contenenti melanina può scurire o schiarire i colori prodotti dagli strati sovrastanti [2]. Inoltre, il colore può influenzare la temperatura e le condizioni di luce [1]. Alcuni camaleonti assumono tonalità più vivaci durante i combattimenti come forma di minaccia [1].",
+  "fonti": [
+   {
+    "id": 17905,
+    "voce": 370649,
+    "sezione": "Mutamenti di colore",
+    "testo": "Alcune specie di camaleonti, ma non tutte, possono mutare il colore della pelle. Il fine primo del mutamento di tonalità non è la mimetizzazione, ma la manifestazione di determinate condizioni fisiche o fisiologiche, o di stati emozionali come la paura. Ad esempio durante i combattimenti assumono, in genere, tonalità più vivaci, come forma di minaccia nei confronti dell'avversario. Infine, influiscono sulla colorazione anche la temperatura e le condizioni di luce.",
+    "titolo": "Chamaeleonidae",
+    "nome": "Camaleonti"
+   },
+   {
+    "id": 17906,
+    "voce": 370649,
+    "sezione": "Mutamenti di colore",
+    "testo": "Il cambiamento di colore dei camaleonti è dovuto ad alcuni strati di cellule specializzate che si trovano sotto la pelle trasparente dell'animale. Le cellule poste nello strato superiore contengono pigmenti gialli e verdi. Quelle dello strato inferiore contengono una sostanza cristallina colorata detta guanina. Le guanofore (cellule della guanina) riflettono una parte della luce incidente, in particolare la luce blu o bianca. Se le cromatofore sovrastanti sono gialle, la luce blu riflessa produce un colore verde. Sotto lo strato delle guanofore e delle cromatofore esiste un terzo strato di cellule melanofore contenenti melanina. Questo strato può scurire o schiarire i colori prodotti dagli strati sovrastanti.",
+    "titolo": "Chamaeleonidae",
+    "nome": "Camaleonti"
+   },
+   {
+    "id": 17893,
+    "voce": 370649,
+    "sezione": "",
+    "testo": "I camaleonti (famiglia Chamaeleonidae Rafinesque, 1815) sono una famiglia di lucertole.\nSi tratta di un gruppo distintivo e altamente specializzato di lucertole native del Vecchio Mondo, di cui fanno parte 202 specie.",
+    "titolo": "Chamaeleonidae",
+    "nome": "Camaleonti"
+   },
+   {
+    "id": 52904,
+    "voce": 1216834,
+    "sezione": "Biologia",
+    "testo": "La principale arma di difesa del camaleonte di Jackson è il mimetismo: al di sotto di un primo strato di pelle trasparente vi sono cellule contenenti pigmenti rossi, gialli e di altri colori ricchi di melanina, in uno strato ancora inferiore ci sono delle cellule che riflettono luce blu o bianca; il camaleonte cambia colore ingrossando o rimpicciolendo uno di questi due strati.",
+    "titolo": "Trioceros jacksonii",
+    "nome": "Camaleonte di Jackson"
+   },
+   {
+    "id": 80067,
+    "voce": 1888332,
+    "sezione": "",
+    "testo": "Devono il nome alla pelliccia folta e lanosa che ricopre il corpo. I colori del pelo sono generalmente scuri e vanno dal rossiccio al bruno al grigio. Le sopracciglia sono molto prominenti\nLa coda è lunga e prensile: l'animale la utilizza come quinto arto per muoversi fra le cime degli alberi, oppure la avvolge saldamente attorno a qualche ramo mentre utilizza i quattro arti per raggiungere i frutti più lontani.\nVivono in gruppi e si nutrono prevalentemente di frutta e materiale vegetale, anche se possono essere osservate nutrirsi di piccoli vertebrati.",
+    "titolo": "Lagothrix",
+    "nome": "Lagothrix"
+   }
+  ],
+  "carte": [
+   {
+    "voce": 370649,
+    "titolo": "Chamaeleonidae",
+    "nome": "Camaleonti",
+    "url": "https://it.wikipedia.org/wiki/Chamaeleonidae"
+   }
+  ],
+  "troncata": false,
+  "secondi": 20
+ },
+ {
+  "domanda": "Quanto è lungo lo squalo balena?",
+  "testo": "La lunghezza totale massima della specie di squalo balena è incerta a causa della mancanza di documentazione dettagliata sugli esemplari più grandi segnalati [3]. Nella letteratura scientifica sono stati riportati squali balena lunghi tra 18 e 20 m [3]. Un individuo lungo 18,8 m è considerato il più grande esemplare registrato in modo affidabile [1]. Un grande squalo balena trovato nel 2012 fu misurato tra 11 e 12 m [2].",
+  "fonti": [
+   {
+    "id": 13277,
+    "voce": 273619,
+    "sezione": "",
+    "testo": "Lo squalo balena (Rhincodon typus Smith, 1828) è uno squalo appartenente all'ordine Orectolobiformes, unico rappresentante del genere Rhincodon e della famiglia Rhincodontidae.\nSi tratta di uno squalo lento e filtratore, nonché la più grande specie di pesce vivente conosciuta. Un individuo lungo 18,8 m è considerato il più grande esemplare registrato in modo affidabile. Lo squalo balena detiene numerosi primati dimensionali nel regno animale, soprattutto quello di animale vivente non cetaceo di gran lunga più massiccio.\nPrima del 1984 era classificato come Rhiniodon nella famiglia Rhinodontidae. Una specie estinta, Rhincodon ferriolensis, è stata descritta in Europa, probabilmente in Spagna, nel Burdigaliano superiore.",
+    "titolo": "Rhincodon typus",
+    "nome": "Squalo balena"
+   },
+   {
+    "id": 13298,
+    "voce": 273619,
+    "sezione": "Segnalazioni di grandi squali balena",
+    "testo": "Il 7 febbraio 2012, un grande squalo balena fu trovato galleggiante a 150 km dalla costa di Karachi, in Pakistan. La lunghezza dell'esemplare fu indicata tra 11 e 12 m, con un peso di circa 15.000 kg.",
+    "titolo": "Rhincodon typus",
+    "nome": "Squalo balena"
+   },
+   {
+    "id": 13292,
+    "voce": 273619,
+    "sezione": "Dimensioni",
+    "testo": "La lunghezza totale massima della specie è incerta, a causa della mancanza di documentazione dettagliata sugli individui più grandi segnalati. Nella letteratura scientifica sono stati riportati squali balena lunghi 18 - 20 m. La maggior parte degli squali balena osservati è più piccola.",
+    "titolo": "Rhincodon typus",
+    "nome": "Squalo balena"
+   },
+   {
+    "id": 35718,
+    "voce": 696976,
+    "sezione": "",
+    "testo": "La caperea (Caperea marginata Gray, 1846), unico membro della famiglia dei Neobalenidi (Neobalaenidae), è una specie di balena con i fanoni. Descritta per la prima volta da John Edward Gray nel 1846, è il Misticeto più piccolo: è lunga 4 - 6,5 m e pesa 3000 – 3500 kg. Nonostante talvolta venga chiamata anche balena franca pigmea, è più imparentata con la balena grigia e le balenottere che con la balena della Groenlandia e le balene franche.",
+    "titolo": "Caperea marginata",
+    "nome": "Caperea"
+   },
+   {
+    "id": 88925,
+    "voce": 2059012,
+    "sezione": "",
+    "testo": "Si tratta di squali di piccole dimensioni (< 1.2 m), che vivono in acque profonde (50 – 713 m) con un areale che spazia tra le acque temperate calde dell'Oceano Atlantico e quelle dell'Oceano Pacifico Occidentale. Presentano occhi allungati, simili a quelli dei gatti, con palpebre nictitanti, piccoli denti canini, ed infine due piccole pinne dorsali senza spina ed una pinna anale. La base della prima pinna dorsale è proprio opposta alle basi delle pinne pelviche. La maggior parte di queste specie è ovovivipara, eccezion fatta per il Proscyllium habereri. La dieta di questi squali indifesi consiste di piccoli pesci e di invertebrati.",
+    "titolo": "Proscylliidae",
+    "nome": "Proscylliidae"
+   }
+  ],
+  "carte": [
+   {
+    "voce": 273619,
+    "titolo": "Rhincodon typus",
+    "nome": "Squalo balena",
+    "url": "https://it.wikipedia.org/wiki/Rhincodon_typus"
+   }
+  ],
+  "troncata": false,
+  "secondi": 16
+ },
+ {
+  "domanda": "Cosa mangia il panda gigante?",
+  "testo": "Il panda gigante si nutre quasi esclusivamente di bambù, consumando fino a 40 kg al giorno [2]. Tecnicamente è onnivoro, poiché può accompagnarsi con uova, insetti e occasionalmente carogne [2]. Tuttavia, non mangia molta carne perché un gene mutato gli ha fatto perdere la capacità di percepire il sapore umami, che dà sapore alla carne [2].",
+  "fonti": [
+   {
+    "id": 3531,
+    "voce": 69703,
+    "sezione": "",
+    "testo": "Il panda gigante o panda maggiore (Ailuropoda melanoleuca David, 1869) è un mammifero appartenente alla famiglia degli ursidi. Originario della Cina centrale, vive nelle regioni montuose del Sichuan; è divenuto, verso la seconda metà del XX secolo, un emblema nazionale cinese, dal 1982 raffigurato sulle monete auree (serie Panda Dorato) e argentee (serie Panda Argentato) cinesi, oltre che simbolo del WWF.",
+    "titolo": "Ailuropoda melanoleuca",
+    "nome": "Panda gigante"
+   },
+   {
+    "id": 3546,
+    "voce": 69703,
+    "sezione": "Alimentazione",
+    "testo": "Nonostante secondo la tassonomia si tratti di un carnivoro, la sua dieta è essenzialmente quella di un erbivoro. In effetti, si nutre quasi esclusivamente di bambù (fino a 40 kg al giorno). Tecnicamente, come molti altri animali, è onnivoro (è noto che il panda accompagna con uova, insetti e occasionalmente carogne, i suoi pasti a base di bambù). Il panda però non mangia molta carne, perché circa 4,2 milioni di anni fa il gene T1R1 si mutò, facendogli perdere la capacità di percepire il sapore umami, che dà il sapore alla carne per gli onnivori e i carnivori. Le sue orecchie si muovono durante la masticazione.",
+    "titolo": "Ailuropoda melanoleuca",
+    "nome": "Panda gigante"
+   },
+   {
+    "id": 3558,
+    "voce": 69703,
+    "sezione": "La scomparsa del bambù",
+    "testo": "Il panda si nutre di germogli di bambù, piante che muoiono dopo la fioritura: nel suo habitat ne esistono numerose specie e ciò impedisce che esse fioriscano e muoiano simultaneamente; invece, nelle zone contaminate dall'intervento umano rimangono spesso pochi tipi di bambù (a volte addirittura uno solo). Nel 1975, essendosi sfortunatamente verificata una fioritura contemporanea di tutte le specie di bambù rimaste, i panda restarono privi di cibo e furono decimati.",
+    "titolo": "Ailuropoda melanoleuca",
+    "nome": "Panda gigante"
+   },
+   {
+    "id": 90229,
+    "voce": 2084299,
+    "sezione": "",
+    "testo": "Ailuropoda microta Pei, 1962, talvolta indicato come panda gigante pigmeo, è una specie estinta di urside appartenente alla linea evolutiva del panda gigante. Visse nella Cina meridionale durante il Pleistocene inferiore, approssimativamente fra 2,4 e 1,9 milioni di anni fa, ed è il più antico rappresentante ben documentato del genere Ailuropoda. Era notevolmente più piccolo del panda gigante moderno (Ailuropoda melanoleuca). Una recente ricostruzione della massa corporea ha fornito valori di circa 68–71 kg, sulla base rispettivamente delle dimensioni del primo molare inferiore e del cranio.",
+    "titolo": "Ailuropoda microta",
+    "nome": "Ailuropoda microta"
+   },
+   {
+    "id": 95880,
+    "voce": 2154536,
+    "sezione": "",
+    "testo": "Anche se l'orso polare è per lo più carnivoro e il panda gigante si nutre quasi interamente di bambù, le restanti sei specie sono onnivore e hanno una dieta molto varia. Fatta eccezione per le coppie durante il periodo del corteggiamento e delle madri con i propri piccoli, gli orsi sono in genere animali solitari. Possono avere abitudini diurne o notturne e possiedono un eccellente olfatto. Nonostante la loro corporatura pesante e l'andatura goffa, sono abili corridori, scalatori e nuotatori.",
+    "titolo": "Ursidae",
+    "nome": "Orso"
+   }
+  ],
+  "carte": [
+   {
+    "voce": 69703,
+    "titolo": "Ailuropoda melanoleuca",
+    "nome": "Panda gigante",
+    "url": "https://it.wikipedia.org/wiki/Ailuropoda_melanoleuca"
+   }
+  ],
+  "troncata": false,
+  "secondi": 14
+ },
+ {
+  "domanda": "L'ornitorinco è velenoso?",
+  "testo": "Il veleno dell'ornitorinco può contenere peptidi o molecole i cui effetti principali non sono mortali, ma che possono menomare gravemente la vittima; non esiste ancora un antidoto per questo veleno [1]. Il maschio dell'ornitorinco possiede uno sperone cavo nelle zampe posteriori, che usa per iniettare un veleno prodotto dalle ghiandole crurali per difesa dai predatori o nei combattimenti per il territorio [2].",
+  "fonti": [
+   {
+    "id": 2731,
+    "voce": 62734,
+    "sezione": "Il veleno",
+    "testo": "Siccome il veleno sembra avere una funzione diversa dai veleni prodotti da specie di non mammiferi, è possibile che contenga peptidi (molecole di peso molecolare inferiore ai 5000 dalton, costituiti da una catena di pochi amminoacidi uniti tra di loro attraverso un legame peptidico o carboamidico) o molecole i cui effetti principali non sono mortali, ma che tuttavia possono menomare gravemente la vittima. Per il veleno non esiste ancora un antidoto.",
+    "titolo": "Ornithorhynchus anatinus",
+    "nome": "Ornitorinco"
+   },
+   {
+    "id": 2730,
+    "voce": 62734,
+    "sezione": "Il veleno",
+    "testo": "Il maschio dell'ornitorinco possiede, in ognuna delle zampe posteriori, uno sperone cavo, che usa per iniettare un veleno prodotto dalle ghiandole crurali, e che usa per difesa dai predatori o nei combattimenti per il territorio. L'assenza dello sperone cavo nella femmina di ornitorinco, tuttavia, non consente di affermare con assoluta certezza che l'uso dello sperone cavo sia esclusivamente finalizzato alla difesa.",
+    "titolo": "Ornithorhynchus anatinus",
+    "nome": "Ornitorinco"
+   },
+   {
+    "id": 2723,
+    "voce": 62734,
+    "sezione": "",
+    "testo": "L'ornitorinco (Ornithorhynchus anatinus Shaw, 1799), detto anche platipo, è un mammifero oviparo semi-acquatico endemico della parte orientale dell'Australia. È una delle cinque specie ancora esistenti che compongono l'ordine dei monotremi, gli unici mammiferi che depongono uova invece di dare alla luce dei piccoli (le altre quattro sono note complessivamente come echidna). È l'unico rappresentante della sua famiglia (Ornithorhynchidae) e del suo genere (Ornithorhynchus), sebbene siano stati trovati alcuni parenti fossili, alcuni dei quali anche nel genere Ornithorhynchus. Il nome scientifico del genere (come quello comune italiano) è composto da due parole greche: ὄρνις òrnis, che significa \"uccello\", e ῥύγχος rhýnchos, che significa \"muso\".",
+    "titolo": "Ornithorhynchus anatinus",
+    "nome": "Ornitorinco"
+   },
+   {
+    "id": 109980,
+    "voce": 2555050,
+    "sezione": "",
+    "testo": "Si tratta di serpenti poco aggressivi e schivi, che tuttavia se molestati possono inoculare un veleno estremamente tossico. Tale veleno è ad azione neuro-tossica e di norma paralizza i centri nervosi e respiratori principali, può causare la morte in poche ore.\nDepongono dalle 8 alle 12 uova per nidiata.\nGeneralmente docile di giorno, può diventare aggressivo e mordace di notte.",
+    "titolo": "Bungarus caeruleus",
+    "nome": "Bungaro comune"
+   },
+   {
+    "id": 274449,
+    "voce": 10395417,
+    "sezione": "",
+    "testo": "Soprannominato localmente the ultimate pit-viper (il crotalo per eccellenza) per la sua difensività, le grandi dimensioni, le zanne e il potente veleno, ha una reputazione temibile, responsabile del maggior numero di morsi di serpente envenomatizzati all'interno del suo areale, in gran parte a causa della sua vicinanza all'uomo, al bestiame e agli animali domestici. Tuttavia, come solitamente è nell'indole dei serpenti velenosi, il terciopelo evita attivamente il contatto con gli esseri umani e gli animali di maggiori dimensioni, con morsi che si verificano generalmente solo quando il serpente si sente impossibilitato a scappare, inseguito o minacciato.",
+    "titolo": "Bothrops asper",
+    "nome": "Bothrops asper"
+   }
+  ],
+  "carte": [
+   {
+    "voce": 62734,
+    "titolo": "Ornithorhynchus anatinus",
+    "nome": "Ornitorinco",
+    "url": "https://it.wikipedia.org/wiki/Ornithorhynchus_anatinus"
+   }
+  ],
+  "troncata": false,
+  "secondi": 15
+ },
+ {
+  "domanda": "Come cova il pinguino imperatore?",
+  "testo": "Il maschio del pinguino imperatore trascorre l'inverno a covare l'uovo sotto la sua piega di pelle, oscillando sulla punta delle zampe, durante i 64 giorni consecutivi fino alla schiusa [3]. Il pinguino imperatore è la sola specie di pinguino in cui la cova viene effettuata dal solo maschio [3].",
+  "fonti": [
+   {
+    "id": 36666,
+    "voce": 708485,
+    "sezione": "Riproduzione",
+    "testo": "Per sopravvivere al freddo e ai venti che talvolta possono soffiare a 200 km/h, i maschi si raggruppano e si dispongono gli uni contro gli altri, come una sorta di testuggine, alternandosi per non restare sempre esposti ai bordi della formazione. Durante tutto il tempo del viaggio, del corteggiamento e della cova, il maschio perde dai 10 ai 15 kg, vale a dire dal 30 al 45% della sua massa iniziale, compresa tra i 35 e i 40 kg.",
+    "titolo": "Aptenodytes forsteri",
+    "nome": "Pinguino imperatore"
+   },
+   {
+    "id": 36627,
+    "voce": 708485,
+    "sezione": "",
+    "testo": "Il pinguino imperatore è noto per il ciclo vitale ben regolato, con gli adulti che ripetono ogni anno lo stesso rituale per riprodursi e allevare i propri piccoli. È la sola specie di pinguino che si riproduce nel corso dell'inverno antartico. Maschi e femmine effettuano un lungo viaggio sul ghiaccio di 50–100 km per formare delle colonie che possono comprendere migliaia di individui. Le femmine depongono un unico uovo, poi lasciano al maschio il compito della cova e tornano verso il mare in cerca di nutrimento. Successivamente, le femmine torneranno alla colonia e allora saranno i maschi a dirigersi verso il mare, mentre le femmine rimangono insieme al pulcino.",
+    "titolo": "Aptenodytes forsteri",
+    "nome": "Pinguino imperatore"
+   },
+   {
+    "id": 36665,
+    "voce": 708485,
+    "sezione": "Riproduzione",
+    "testo": "Il trasferimento dell'uovo può rivelarsi complicato e durante questa operazione molte coppie lo fanno cadere. Quando ciò accade, l'embrione va rapidamente perduto, in quanto l'uovo non può resistere alle temperature estremamente basse del terreno ghiacciato. Il maschio trascorre l'inverno a covare l'uovo sotto la sua piega di pelle, oscillando sulla punta delle zampe, durante i 64 giorni consecutivi, fino alla schiusa. Il pinguino imperatore è la sola specie di pinguino in cui la cova viene effettuata dal solo maschio. Al momento della schiusa dell'uovo, il maschio digiuna ormai da circa 115 giorni dopo il suo arrivo nella colonia.",
+    "titolo": "Aptenodytes forsteri",
+    "nome": "Pinguino imperatore"
+   },
+   {
+    "id": 38001,
+    "voce": 745686,
+    "sezione": "",
+    "testo": "Ciò che lo contraddistingue dai pinguini odierni, oltre alle grandi dimensioni (se si pensa che il pinguino imperatore, il più grande pinguino vivente, raggiunge al massimo 1,20 m di altezza) è la presenza di un legamento piegato nell'ala, eredità di un passato da uccello volatore. Questo legamento si è poi perso con l'evoluzione, a favore di un maggiore adattamento all'ambiente acquatico.",
+    "titolo": "Anthropornis",
+    "nome": "Anthropornis"
+   },
+   {
+    "id": 36392,
+    "voce": 705328,
+    "sezione": "",
+    "testo": "Il pinguino africano (Spheniscus demersus Linnaeus, 1758), noto anche come pinguino del Capo o pinguino sudafricano, è una specie di pinguino appartenente al genere Spheniscus, originaria delle coste dell'Africa meridionale. Come tutti i pinguini esistenti, è incapace di volare, presenta un corpo aerodinamico ed ali irrigidite e appiattite, trasformate in pagaie adatte alla vita in ambiente marino. Gli adulti pesano in media tra 2,2 e 3,5 kg e possono raggiungere un'altezza di 60-70 cm. Questa specie è caratterizzata da distintive chiazze di pelle rosa sopra gli occhi e da una \"maschera\" nera che ricopre quasi tutto il volto.",
+    "titolo": "Spheniscus demersus",
+    "nome": "Pinguino africano"
+   }
+  ],
+  "carte": [
+   {
+    "voce": 708485,
+    "titolo": "Aptenodytes forsteri",
+    "nome": "Pinguino imperatore",
+    "url": "https://it.wikipedia.org/wiki/Aptenodytes_forsteri"
+   }
+  ],
+  "troncata": false,
+  "secondi": 13
+ },
+ {
+  "domanda": "Come comunicano le api?",
+  "testo": "Le api comunicano attraverso diversi metodi. *Apis dorsata* utilizza un linguaggio di danza, noto come danza dell'oscillazione, per comunicare la posizione delle fonti di cibo, indicando distanza, redditività e direzione [3]. Queste api danzano all'aperto producendo segnali sonori di alta intensità nell'aria [3]. *Apis mellifera* comunica l'individuazione di una fonte di cibo a 50-100 m con una danza circolare, muovendosi con passi piccoli e rapidi sulla superficie del favo [4]. Inoltre, *Apis mellifera* utilizza la danza dell'addome o danza a 8 per comunicare l'esatta posizione di una fonte di cibo, specialmente quando questa è a una distanza maggiore di una certa soglia [5].",
+  "fonti": [
+   {
+    "id": 21205,
+    "voce": 436597,
+    "sezione": "",
+    "testo": "Le api (Apis Linnaeus, 1758) fanno parte di un genere di insetti sociali della famiglia Apidae. È l'unico genere della tribù Apini. Due delle specie comprese nel genere possono essere \"gestite\" dall'uomo, ovvero Apis mellifera e Apis cerana.",
+    "titolo": "Apis",
+    "nome": "Api"
+   },
+   {
+    "id": 69266,
+    "voce": 1680901,
+    "sezione": "Comunicazione",
+    "testo": "Producono inoltre suoni con le loro danze durante la notte, poiché sono le uniche api del suo genere che mostrano attività di foraggiamento notturno. Inoltre, ci sono alcune prove che Apis dorsata danzi anche per scopi migratori. Le api che sono tornate dal nuovo sito di nidificazione eseguono danze che avvisano la colonia di informazioni come la direzione del nuovo sito di nidificazione.",
+    "titolo": "Apis dorsata",
+    "nome": "Ape gigante dell'India"
+   },
+   {
+    "id": 69265,
+    "voce": 1680901,
+    "sezione": "Comunicazione",
+    "testo": "L'Apis dorsata utilizza quello che è noto come linguaggio di danza, noto anche come danza dell'oscillazione, per comunicare la posizione delle fonti di cibo alle altre api nella colonia. Il linguaggio di danza indica la distanza, la redditività e la direzione della fonte di cibo. Queste api sociali danzano all'aperto e le loro danze producono segnali sonori di alta intensità nell'aria. L'orientamento del corpo dell'ape che danza punta nella direzione della fonte di cibo e la frequenza del suono indica la redditività della fonte di cibo. L'Apis dorsata produce danze silenziose, che di solito coinvolgono segnali visivi durante il giorno.",
+    "titolo": "Apis dorsata",
+    "nome": "Ape gigante dell'India"
+   },
+   {
+    "id": 30092,
+    "voce": 625530,
+    "sezione": "La danza circolare",
+    "testo": "Quando individua una fonte di cibo, posta a 50–100 m, l'ape lo comunica alle compagne con la danza circolare, che inizia a eseguire non appena ha scaricato gran parte del raccolto. Si muove con passi piccoli ma rapidi sulla superficie del favo, descrivendo cerchi stretti e variando spesso direzione. Dopo un periodo di danza che può durare pochi secondi o anche un minuto, l'ape rigurgita una gocciolina di nettare. L'ape ripete la danza diverse volte in vari punti dell'alveare, dopodiché esce e riprende la sua attività esplorativa.",
+    "titolo": "Apis mellifera",
+    "nome": "Ape europea"
+   },
+   {
+    "id": 30094,
+    "voce": 625530,
+    "sezione": "La danza dell'addome o danza a 8",
+    "testo": "Ben più complessa della precedente, la danza dell'addome comunica alle compagne non solo che c'è una fonte di cibo, ma anche l'esatta posizione della stessa. Viene usata nel caso in cui la fonte si trovi a una distanza dall'alveare maggiore di una certa soglia che varia con la sottospecie; poiché le api si spingono fino a un raggio di tre chilometri dall'alveare, giocoforza il contenuto informativo dev'essere maggiore. Le api percorrono rapidamente un breve tratto rettilineo agitando l'addome, poi eseguono una evoluzione rotatoria a sinistra tornando al punto di partenza, percorrono ancora il tratto rettilineo agitando l'addome e compiono l'evoluzione rotatoria a destra. Questo schema viene ripetuto molte volte.",
+    "titolo": "Apis mellifera",
+    "nome": "Ape europea"
+   }
+  ],
+  "carte": [
+   {
+    "voce": 436597,
+    "titolo": "Apis",
+    "nome": "Api",
+    "url": "https://it.wikipedia.org/wiki/Apis"
+   },
+   {
+    "voce": 1680901,
+    "titolo": "Apis dorsata",
+    "nome": "Ape gigante dell'India",
+    "url": "https://it.wikipedia.org/wiki/Apis_dorsata"
+   },
+   {
+    "voce": 625530,
+    "titolo": "Apis mellifera",
+    "nome": "Ape europea",
+    "url": "https://it.wikipedia.org/wiki/Apis_mellifera"
+   }
+  ],
+  "troncata": false,
+  "secondi": 21
+ },
+ {
+  "domanda": "Qual è l'animale più grande del mondo?",
+  "testo": "La balenottera azzurra è il più grande animale finora apparso sulla Terra [1][4].",
+  "fonti": [
+   {
+    "id": 792,
+    "voce": 2826,
+    "sezione": "",
+    "testo": "La classe dei mammiferi conta oltre 6.000 specie attualmente viventi, variabili in forma e dimensioni, dai pochi centimetri e due grammi di peso del mustiolo agli oltre 30 metri e 150 tonnellate della balenottera azzurra, il più grande animale finora apparso sulla Terra. Data la loro diffusione cosmopolita e il loro successo evolutivo, i mammiferi hanno colonizzato ogni ambiente, dalle calotte glaciali ai caldi deserti; alcuni gruppi (sirenii, pinnipedi e cetacei) sono riusciti a colonizzare anche l'ambiente acquatico, mentre altri hanno sviluppato delle ali membranacee per volare attivamente (pipistrelli).",
+    "titolo": "Mammalia",
+    "nome": "Mammiferi"
+   },
+   {
+    "id": 110554,
+    "voce": 2585303,
+    "sezione": "",
+    "testo": "Gli elefanti (Elephantidae Gray, 1821) sono una famiglia di mammiferi appartenente all'ordine dei proboscidati.\nLa famiglia comprende i più grandi animali terrestri viventi e rappresenta inoltre gli unici esponenti ancora esistenti di questo ordine. Si distinguono tre specie attuali: l'elefante africano, che abita le vaste regioni aperte dell'Africa a sud del Sahara; l'elefante di foresta, anch'esso africano ma confinato per lo più nelle foreste pluviali tropicali; e l'elefante asiatico, diffuso nell'Asia meridionale e sud-orientale, che occupa una grande varietà di ambienti.",
+    "titolo": "Elephantidae",
+    "nome": "Elefanti"
+   },
+   {
+    "id": 316,
+    "voce": 895,
+    "sezione": "",
+    "testo": "Oltre a comprendere alcuni dei più grandi animali mai esistiti sul pianeta Terra, i cetacei sono i mammiferi meglio adattati per la vita in ambiente acquatico, sono gli unici mammiferi viventi, assieme ai sirenii (dugonghi e lamantini), che svolgono l'intero ciclo biologico in acqua, compresa la riproduzione, e sono anche capaci di alimentarsi e consumare la preda in acqua, un aspetto che i mammiferi parzialmente adattati alla vita in ambiente marino, come i pinnipedi, l'orso polare e la lontra marina, non sono in grado di fare (possono catturare le prede in acqua ma sono costretti a consumarle fuori dall'acqua).",
+    "titolo": "Cetacea",
+    "nome": "Cetacei"
+   },
+   {
+    "id": 318,
+    "voce": 895,
+    "sezione": "",
+    "testo": "L'infraordine Cetacea comprende circa 85 specie, quasi tutte marine tranne 5 specie di delfini di acqua dolce. Le specie sono suddivise in due parvordini, Mysticeti ed Odontoceti. Esiste un terzo parvordine, Archaeoceti, cui appartengono solo specie estinte.\nTra i misticeti si trovano gli animali comunemente chiamati balene, i più grandi conosciuti al mondo: in particolare la balenottera azzurra è il più grande animale oggi presente sulla Terra. Tra gli odontoceti, invece, si trovano capodogli, delfini e orche, spesso allevati e addestrati nei delfinari.\nLa branca della biologia che si occupa dello studio di questi animali è la cetologia.",
+    "titolo": "Cetacea",
+    "nome": "Cetacei"
+   },
+   {
+    "id": 16635,
+    "voce": 344756,
+    "sezione": "",
+    "testo": "Tutti gli pterosauri erano ricoperti da uno strato di peluria costituita da picnofibre che coprivano i loro corpi e parte delle loro ali. Gli pterosauri avevano dimensioni variabili, dai piccolissimi anurognathidi ai più grandi animali volanti a noi noti, tra cui Arambourgiania, Quetzalcoatlus e Hatzegopteryx.\nNei media gli pterosauri sono spesso indicati al grande pubblico come \"dinosauri volanti\", ma questo è scientificamente scorretto.",
+    "titolo": "Pterosauria",
+    "nome": "Pterosauria"
+   }
+  ],
+  "carte": [
+   {
+    "voce": 119820,
+    "titolo": "Balaenoptera musculus",
+    "nome": "Balenottera azzurra",
+    "url": "https://it.wikipedia.org/wiki/Balaenoptera_musculus"
+   },
+   {
+    "voce": 2826,
+    "titolo": "Mammalia",
+    "nome": "Mammiferi",
+    "url": "https://it.wikipedia.org/wiki/Mammalia"
+   },
+   {
+    "voce": 895,
+    "titolo": "Cetacea",
+    "nome": "Cetacei",
+    "url": "https://it.wikipedia.org/wiki/Cetacea"
+   }
+  ],
+  "troncata": false,
+  "secondi": 8
+ },
+ {
+  "domanda": "Come costruisce le dighe il castoro?",
+  "testo": "I castori costruiscono le dighe utilizzando ramoscelli e tronchi d'albero, oppure, più solidamente, con fango, rami e pietre [2]. Con il tempo, le dighe vengono riparate e ingrandite, e i materiali galleggianti rimasti impigliati nella struttura, insieme alle radici della vegetazione che cresce sopra, servono a rinforzarle [2].",
+  "fonti": [
+   {
+    "id": 178069,
+    "voce": 4763886,
+    "sezione": "",
+    "testo": "I castori (Castor Linnaeus, 1758) sono un genere di roditori semiacquatici, unici rappresentanti viventi della famiglia dei castoridi (Castoridae, un tempo molto più diffusa), noti per l'abilità con la quale costruiscono dighe.",
+    "titolo": "Castor (zoologia)",
+    "nome": "Castori"
+   },
+   {
+    "id": 178079,
+    "voce": 4763886,
+    "sezione": "Le dighe",
+    "testo": "Le dighe, utilizzate dai castori per ampliare l'area intorno alle loro tane e aumentare la profondità dell'acqua, sono costruite con ramoscelli e tronchi d'albero, oppure, più solidamente, con fango, rami e pietre. Con il passare del tempo le dighe vengono riparate e ingrandite, e i materiali galleggianti che rimangono impigliati nella struttura, nonché le radici della vegetazione che cresce sopra di essa, servono a rinforzarle ulteriormente.\nSpesso il castoro costruisce più dighe successive lungo il corso d'acqua. Una diga posta più a valle può innalzare il livello dell'acqua a valle della diga principale, riducendo così il dislivello idraulico attraverso quest'ultima e, di conseguenza, la pressione idrostatica che essa deve sostenere.",
+    "titolo": "Castor (zoologia)",
+    "nome": "Castori"
+   },
+   {
+    "id": 178080,
+    "voce": 4763886,
+    "sezione": "Le dighe",
+    "testo": "Le dighe sono alte circa 1.5 m, larghe più di 3 m alla base e più strette in cima. Nel parco nazionale delle Montagne Rocciose, in Colorado, venne trovata una diga costruita da un castoro, lunga più di 300 m.\nI bacini artificiali dei castori attirano pesci, anatre e altri animali acquatici. Sebbene le dighe provochino locali inondazioni, esse aiutano a controllare il volume delle acque di superficie e riducono le inondazioni a fondo valle. A lungo andare, questi bacini si riempiono di sedimenti e gli animali si spostano allora verso una nuova zona. La zona abbandonata si trasforma in un prato.",
+    "titolo": "Castor (zoologia)",
+    "nome": "Castori"
+   },
+   {
+    "id": 72021,
+    "voce": 1729179,
+    "sezione": "",
+    "testo": "Ha subìto, infatti, adattamenti fisici che comprendono ali ridotte e gambe e piedi più grandi e più forti, un potente becco, con il quale rompe il guscio delle uova, ed una massiccia lingua con la punta a pennello, che gli permette di consumarne agevolmente il contenuto. Si nutre opportunisticamente anche di uccelli morti, frattaglie di pesce, piccoli invertebrati, oltre che di semi e bacche. Facile da osservare, territoriale e monogamo, vive da solo o in coppia e, occasionalmente, in piccoli gruppi. Nidifica da settembre a febbraio. La specie utilizza praticamente tutti gli habitat disponibili, frequenta valli riparate, radure erbose e brughiere umide, forteti di felci arboree, piantagioni e frutteti.",
+    "titolo": "Turdus eremita",
+    "nome": "Tordo delle Tristan"
+   },
+   {
+    "id": 36040,
+    "voce": 702161,
+    "sezione": "",
+    "testo": "Mangia inoltre le uova di altri uccelli, e rompe le più grosse scagliando loro addosso grandi ciottoli. Utilizza anche rametti per arrotolare ciuffi di lana usati per la costruzione del nido, rappresentando così l'esempio di impiego degli utensili, raro negli uccelli. I capovaccai che nidificano nelle regioni temperate migrano a sud in inverno, mentre le popolazioni tropicali sono relativamente sedentarie. Il numero di esemplari è diminuito nel corso del XX secolo, e alcune popolazioni insulari sono minacciate dalla caccia, dagli avvelenamenti accidentali e dalla collisione con i cavi elettrici.",
+    "titolo": "Neophron percnopterus",
+    "nome": "Capovaccaio"
+   }
+  ],
+  "carte": [
+   {
+    "voce": 4763886,
+    "titolo": "Castor (zoologia)",
+    "nome": "Castori",
+    "url": "https://it.wikipedia.org/wiki/Castor_%28zoologia%29"
+   }
+  ],
+  "troncata": false,
+  "secondi": 9
+ },
+ {
+  "domanda": "Dove vive l'orso polare?",
+  "testo": "L'orso polare vive nell'Artico e nelle regioni limitrofe [2]. Il suo areale include la Groenlandia, il Canada, l'Alaska, la Russia e l'arcipelago norvegese delle Svalbard [2]. Gli esemplari sono stati osservati fino a 25 km dal Polo Nord [2]. I limiti meridionali della distribuzione includono la baia di James e le province canadesi di Terranova e Labrador, l'isola di Saint Matthew e le isole Pribilof in Alaska [2]. Non risiede stabilmente in Islanda, ma sono stati registrati individui che vi sono giunti occasionalmente attraverso il ghiaccio marino [2].",
+  "fonti": [
+   {
+    "id": 3427,
+    "voce": 69498,
+    "sezione": "",
+    "testo": "L'orso polare o orso bianco (Ursus maritimus Phipps, 1774) è un grande urside originario dell'Artico e delle regioni circostanti. È strettamente imparentato con l'orso bruno, con il quale può incrociarsi generando prole ibrida. In termini di massa corporea, è la più grande specie vivente di orso e il più grande carnivoro terrestre esistente: i maschi adulti pesano generalmente tra 300 e 800 kg. La specie presenta un marcato dimorfismo sessuale, poiché le femmine adulte sono molto più piccole dei maschi. L'orso polare possiede una pelliccia bianca o giallastra, pelle nera e uno spesso strato di grasso sottocutaneo.",
+    "titolo": "Ursus maritimus",
+    "nome": "Orso polare"
+   },
+   {
+    "id": 3454,
+    "voce": 69498,
+    "sezione": "Distribuzione e habitat",
+    "testo": "L'orso polare vive nell'Artico e nelle regioni limitrofe. Il suo areale comprende la Groenlandia, il Canada, l'Alaska, la Russia e l'arcipelago norvegese delle Svalbard. Esemplari della specie sono stati osservati fino a soli 25 km dal Polo Nord. I limiti meridionali della distribuzione comprendono la baia di James e le province canadesi di Terranova e Labrador, nonché l'isola di Saint Matthew e le isole Pribilof, in Alaska. L'orso polare non risiede stabilmente in Islanda, ma vi sono stati registrati occasionalmente individui giunti sull'isola attraverso il ghiaccio marino.",
+    "titolo": "Ursus maritimus",
+    "nome": "Orso polare"
+   },
+   {
+    "id": 3455,
+    "voce": 69498,
+    "sezione": "Distribuzione e habitat",
+    "testo": "Poiché l'espansione delle attività umane nel suo remoto ambiente naturale è rimasta relativamente limitata, la specie è ancora presente in gran parte del proprio areale originario, conservandone una porzione maggiore rispetto a qualsiasi altro grande carnivoro terrestre.",
+    "titolo": "Ursus maritimus",
+    "nome": "Orso polare"
+   },
+   {
+    "id": 267920,
+    "voce": 9539809,
+    "sezione": "",
+    "testo": "L'orso nero dei ghiacciai (Ursus americanus emmonsii), detto anche orso blu o orso Glacier, è una sottospecie di orso nero endemico dell'Alaska sudorientale, dell'estremità nord-occidentale della Columbia Britannica e dell'estremo sud-ovest dello Yukon.",
+    "titolo": "Ursus americanus emmonsii",
+    "nome": "Orso dei ghiacciai"
+   },
+   {
+    "id": 58358,
+    "voce": 1382430,
+    "sezione": "",
+    "testo": "L'orso bruno della Kamčatka (Ursus arctos beringianus Middendorff, 1851), noto anche come orso bruno dell'Estremo Oriente, è una sottospecie di orso bruno originaria della penisola di Kamčatka e dell'isola Karaginskij, ma che è diffusa verso nord anche in tutto il distretto autonomo di Korjak. Si trova inoltre sulla fascia costiera occidentale del mare di Ochotsk e ad est dei monti costieri fino alla baia di Uda a sud, sulle isole Šantar e sulle isole Curili settentrionali.",
+    "titolo": "Ursus arctos beringianus",
+    "nome": "Orso bruno della Kamčatka"
+   }
+  ],
+  "carte": [
+   {
+    "voce": 69498,
+    "titolo": "Ursus maritimus",
+    "nome": "Orso polare",
+    "url": "https://it.wikipedia.org/wiki/Ursus_maritimus"
+   }
+  ],
+  "troncata": false,
+  "secondi": 14
+ },
+ {
+  "domanda": "Cosa mangia la giraffa?",
+  "testo": "La dieta delle giraffe si basa principalmente su foglie, frutti e fiori di piante legnose, in particolare delle specie di acacia [1]. La loro dieta si basa principalmente sui ramoscelli degli alberi, come quelli dei generi Acacia, Commiphora e Terminalia, che forniscono calcio e proteine [3]. Inoltre, si nutrono di arbusti, erba e frutti, consumando in media circa 34 kg di foglie al giorno [3]. Quando sono agitate, possono strappare e masticare pezzi di corteccia dai rami [3]. Occasionalmente visitano carcasse per leccare carne essiccata dalle ossa [3].",
+  "fonti": [
+   {
+    "id": 118528,
+    "voce": 2958367,
+    "sezione": "",
+    "testo": "Le giraffe abitano principalmente savane e aree boschive. La loro dieta si basa su foglie, frutti e fiori di piante legnose, principalmente delle specie di acacia, che sono spesso fuori dalla portata della maggior parte degli altri erbivori.",
+    "titolo": "Giraffa",
+    "nome": "Giraffa"
+   },
+   {
+    "id": 118526,
+    "voce": 2958367,
+    "sezione": "",
+    "testo": "Giraffa (Brisson, 1762) è un genere di mammiferi artiodattili, a cui appartengono le giraffe. Originarie dell'Africa, sono i più alti animali terrestri e i più grandi ruminanti esistenti. Tradizionalmente, il genere comprendeva una singola specie, Giraffa camelopardalis L., con nove sottospecie. Più recentemente, i ricercatori hanno proposto che esistano quattro specie esistenti, distinguibili morfologicamente in base al loro areale e alle macchie del loro mantello. Sono inoltre note sette specie estinte, conosciute grazie a fossili.",
+    "titolo": "Giraffa",
+    "nome": "Giraffa"
+   },
+   {
+    "id": 118578,
+    "voce": 2958367,
+    "sezione": "Habitat e alimentazione",
+    "testo": "La dieta delle giraffe si basa principalmente sui ramoscelli degli alberi, in particolare dei generi Acacia, Commiphora e Terminalia, che forniscono importanti fonti di calcio e proteine, essenziali per sostenere il loro rapido tasso di crescita. Inoltre, si nutrono di arbusti, erba e frutti, consumando in media circa 34 kg di foglie al giorno. Quando sono agitate, possono strappare e masticare pezzi di corteccia dai rami. Sebbene siano erbivore, è noto che occasionalmente visitino carcasse per leccare carne essiccata dalle ossa.\nDurante la stagione umida, il cibo abbondante consente loro di disperdersi su vasta aree, mentre nella stagione secca si concentrano attorno agli alberi e agli arbusti sempreverdi rimasti.",
+    "titolo": "Giraffa",
+    "nome": "Giraffa"
+   },
+   {
+    "id": 217784,
+    "voce": 6082650,
+    "sezione": "",
+    "testo": "La giraffa meridionale (Giraffa giraffa (Schreber, 1784)) è una specie appartenente al genere Giraffa diffusa in Africa meridionale.",
+    "titolo": "Giraffa giraffa",
+    "nome": "Giraffa meridionale"
+   },
+   {
+    "id": 39242,
+    "voce": 758677,
+    "sezione": "",
+    "testo": "La giraffa sudafricana o giraffa del Capo (Giraffa camelopardalis giraffa (von Schreber, 1784)) è una sottospecie di giraffa presente in Sudafrica, Namibia, Botswana, Zimbabwe e Mozambico. Presenta macchie arrotondate o squadrate, alcune delle quali hanno un disegno a stella più scuro al loro interno, che arrivano quasi fino agli zoccoli.\nNel 2016, la popolazione è stata stimata a 31.500 individui in natura.",
+    "titolo": "Giraffa camelopardalis giraffa",
+    "nome": "Giraffa sudafricana"
+   }
+  ],
+  "carte": [
+   {
+    "voce": 2958367,
+    "titolo": "Giraffa",
+    "nome": "Giraffa",
+    "url": "https://it.wikipedia.org/wiki/Giraffa"
+   }
+  ],
+  "troncata": false,
+  "secondi": 13
+ },
+ {
+  "domanda": "Come caccia il barbagianni?",
+  "testo": "Il barbagianni è un superpredatore che si nutre di arvicole, rane, insetti e animali dannosi per l'uomo come ratti, topi e talpe [3]. Un barbagianni adulto mangia approssimativamente tre topi al giorno [3]. Durante il periodo dell'accoppiamento, il maschio offre alla femmina una preda per ottenere la sua disponibilità sessuale [3]. Il barbagianni utilizza un volo oscillante quando si avvicina ai terreni di caccia, una tecnica unica nella sua specie, che gli permette di sorprendere le prede ignorandone il suo arrivo [1].",
+  "fonti": [
+   {
+    "id": 14005,
+    "voce": 292436,
+    "sezione": "Descrizione",
+    "testo": "Sono pallidi, 33 - 39 cm di altezza con un'apertura alare di 80 - 95 cm e hanno lunghe zampe. Hanno un volo oscillante quando si avvicinano ai terreni di caccia. Questa particolare tecnica è unica nella sua specie: quello del barbagianni è infatti noto per essere il volo più silenzioso fra tutti gli uccelli conosciuti. L'animale è infatti rapace e principalmente carnivoro, e una tale capacità è fondamentale per poter sorprendere le prede, ignare del suo arrivo. Tutto ciò è possibile grazie alla sua particolare fisionomia.",
+    "titolo": "Tyto alba",
+    "nome": "Barbagianni comune"
+   },
+   {
+    "id": 14018,
+    "voce": 292436,
+    "sezione": "Riproduzione",
+    "testo": "Dopo il primo mese di vita i pulcini sono ora ricoperti da un nuovo strato di piume che gli consente di scaldarsi, rendendo non più necessaria la presenza continua della madre, che prende a lasciare il nido più spesso onde collaborare con il compagno nella cattura delle prede per sostenere la prole. Dopo circa 50-60 giorni i piccoli cominciano ad abbandonare il nido, ma rimangono per i genitori per ancora quasi un mese, durante il quale imparano le tecniche di caccia e di sopravvivenza. I piccoli di Barbagianni diventano completamente indipendenti dopo circa 70-90 giorni dalla schiusa delle uova.",
+    "titolo": "Tyto alba",
+    "nome": "Barbagianni comune"
+   },
+   {
+    "id": 14010,
+    "voce": 292436,
+    "sezione": "Alimentazione",
+    "testo": "È un superpredatore. Si nutre di arvicole, rane e insetti e di animali dannosi per l'uomo come i ratti, i topi e le talpe.\nUn barbagianni adulto mangia approssimativamente 3 topi al giorno. Durante il periodo dell'accoppiamento, il maschio offre alla femmina una preda per ottenere la sua disponibilità sessuale. Una coppia che alleva dai 3 ai 5 piccoli consumerà molti più roditori.",
+    "titolo": "Tyto alba",
+    "nome": "Barbagianni comune"
+   },
+   {
+    "id": 62319,
+    "voce": 1497753,
+    "sezione": "",
+    "testo": "I Titonidi (Tytonidae Ridgway, 1914) o Barbagianni sono una famiglia di uccelli rapaci notturni dell'ordine Strigiformes.",
+    "titolo": "Tytonidae",
+    "nome": "Barbagianni"
+   },
+   {
+    "id": 146569,
+    "voce": 3943495,
+    "sezione": "Alimentazione",
+    "testo": "Si nutre prevalentemente di piccoli mammiferi (in particolare una delle sue prede preferite è il ratto malgascio Eliurus antsingy), ma anche di rane, gechi e insetti.",
+    "titolo": "Tyto soumagnei",
+    "nome": "Barbagianni del Madagascar"
+   }
+  ],
+  "carte": [
+   {
+    "voce": 292436,
+    "titolo": "Tyto alba",
+    "nome": "Barbagianni comune",
+    "url": "https://it.wikipedia.org/wiki/Tyto_alba"
+   }
+  ],
+  "troncata": false,
+  "secondi": 13
+ }
+]

@@ -112,13 +112,33 @@ def approfondimento(domanda: str) -> bool:
     return bool(p) and p <= APPROFONDIRE and not p & INTERROGATIVI
 
 
-class Motore:
+class Archivio:
+    """Le voci salvate, da leggere: basta per tutto cio' che non e' una ricerca."""
+
     def __init__(self):
         if not DB_WIKI.exists():
             raise FileNotFoundError("Indice assente: esegui prima prepara.bat")
         self.db = sqlite3.connect(f"{DB_WIKI.as_uri()}?mode=ro", uri=True, check_same_thread=False)
         self.db.row_factory = sqlite3.Row
         self.blocco = threading.Lock()
+
+    def voce(self, id_: int) -> dict | None:
+        """La voce intera, ricomposta dai passaggi."""
+        with self.blocco:
+            v = self.db.execute("SELECT * FROM voci WHERE id = ?", (id_,)).fetchone()
+            if not v:
+                return None
+            righe = self.db.execute(
+                "SELECT id, livello, sezione, continua, testo FROM passaggi WHERE id BETWEEN ? AND ? ORDER BY id",
+                (v["primo"], v["ultimo"])).fetchall()
+        return {"id": v["id"], "titolo": v["titolo"], "nome": v["nome"], "data": v["data"][:10],
+                "url": f"https://{CONFIG['lingua']}.wikipedia.org/w/index.php?oldid={v['revisione']}",
+                "scheda": json.loads(v["scheda"]), "passaggi": [dict(r) for r in righe]}
+
+
+class Motore(Archivio):
+    def __init__(self):
+        super().__init__()
         n = self.db.execute("SELECT count(*) FROM vettori").fetchone()[0]
         self.id_vettori = np.empty(n, dtype=np.int64)
         self.vettori = np.empty((n, DIMENSIONE), dtype=np.float32)
@@ -373,15 +393,3 @@ class Motore:
             trovate = ((t, self.db.execute("SELECT id FROM voci WHERE titolo = ?", (t,)).fetchone()) for t in titoli)
             return {t: r["id"] for t, r in trovate if r}
 
-    def voce(self, id_: int) -> dict | None:
-        """La voce intera, ricomposta dai passaggi."""
-        with self.blocco:
-            v = self.db.execute("SELECT * FROM voci WHERE id = ?", (id_,)).fetchone()
-            if not v:
-                return None
-            righe = self.db.execute(
-                "SELECT id, livello, sezione, continua, testo FROM passaggi WHERE id BETWEEN ? AND ? ORDER BY id",
-                (v["primo"], v["ultimo"])).fetchall()
-        return {"id": v["id"], "titolo": v["titolo"], "nome": v["nome"], "data": v["data"][:10],
-                "url": f"https://{CONFIG['lingua']}.wikipedia.org/w/index.php?oldid={v['revisione']}",
-                "scheda": json.loads(v["scheda"]), "passaggi": [dict(r) for r in righe]}

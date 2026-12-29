@@ -5,6 +5,11 @@
 Albero delle parentele animali con una chat locale, che risponde solo con le voci di Wikipedia in italiano salvate su
 questo PC e cita le fonti.
 
+### ▶ [Prova l'anteprima nel browser](https://giovannibolla.github.io/WikiFauna/)
+
+Albero, card, confronto e quiz funzionano come nell'app. La chat ripete 15 risposte registrate dall'app vera, con le
+loro fonti: per fare le tue domande, installala.
+
 > [!IMPORTANT]
 > **Puoi chattare con l'AI anche offline.** Una volta scaricato tutto con la preparazione, internet non serve più:
 > modello, voci e ricerca funzionano sul tuo PC. La rete serve solo per cercare altre specie e scaricare nuove foto.
@@ -77,6 +82,7 @@ Dopo una modifica a `pulisci.py` o `indicizza.py`, chiudi WikiFauna e ricostruis
 | File | Compito |
 |---|---|
 | `wikichat/installa.py`, `wikichat/pacchetto.py` | Scaricano i dati pronti alla prima installazione e creano quel pacchetto |
+| `wikichat/registra.py`, `wikichat/anteprima.py` | Registrano gli esempi e costruiscono l'anteprima online |
 | `wikichat/scarica.py` | Scarica il wikitesto delle voci con `regno = Animalia` in `data/grezzo.db` |
 | `wikichat/pulisci.py` | Toglie immagini, tabelle, note e template; estrae la classificazione |
 | `wikichat/indicizza.py` | Crea `data/wiki.db`: testi, indice per parole chiave, vettori delle introduzioni |
@@ -123,6 +129,21 @@ nomina l'animale.
 
 ```powershell
 .venv\Scripts\python.exe -m pytest -q
+```
+
+## Anteprima online
+
+GitHub la ricostruisce e la pubblica da solo a ogni modifica inviata (`.github/workflows/anteprima.yml`). Per cambiare gli
+esempi modifica `anteprima/domande.txt`, poi con WikiFauna aperta registra le risposte nuove:
+
+```powershell
+.venv\Scripts\python -X utf8 -m wikichat.registra
+```
+
+Rileggi `anteprima/esempi.json` prima di pubblicare: il modello può sbagliare. Per costruire la pagina in `anteprima/sito`:
+
+```powershell
+.venv\Scripts\python -X utf8 -m wikichat.anteprima
 ```
 
 ## Licenze

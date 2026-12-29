@@ -40,6 +40,7 @@ let evidenziaLista = ricorda.leggi("evidenzia", true), righe = ricorda.leggi("ri
 let inScheda = null;             // specie mostrata nella scheda
 
 const $ = id => document.getElementById(id);
+const ANTEPRIMA = !!window.ANTEPRIMA;      // pagina dimostrativa online: senza server non si possono aggiungere specie
 const scalaX = () => zoomX ?? zoom;
 function impostaZoom(z, x = null) { zoom = z; zoomX = x; adattato = false; }
 const calmo = matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -369,8 +370,8 @@ function mostraScheda(n, { apri = true } = {}) {
     d.append(el("div", { class: "azioni" },
       !n.fuori && el("button", { class: "tasto pieno", id: "al-confronto", onclick: () => alConfronto(s) }),
       !n.fuori && el("button", { class: "tasto", id: "alla-lista", onclick: () => allaLista(s) }),
-      n.fuori && el("button", { class: "tasto pieno", onclick: e => aggiungiDaCard(e.target, s) }, "Aggiungi all'albero"),
-      s.incompleta && el("button", { class: "tasto", onclick: e => aggiungiDaCard(e.target, s) }, "Scarica la foto"),
+      n.fuori && !ANTEPRIMA && el("button", { class: "tasto pieno", onclick: e => aggiungiDaCard(e.target, s) }, "Aggiungi all'albero"),
+      s.incompleta && !ANTEPRIMA && el("button", { class: "tasto", onclick: e => aggiungiDaCard(e.target, s) }, "Scarica la foto"),
       el("a", { href: s.url, target: "_blank", rel: "noopener" }, "Leggi su Wikipedia")));
     if (s.stato) d.append(
       el("div", { class: "scala", "aria-hidden": "true" }, SCALA.map(c => el("span", c === s.stato ? { class: "qui", style: `--c:${STATI[c][1]};--t:${STATI[c][2]}` } : {}, c))),
@@ -382,7 +383,7 @@ function mostraScheda(n, { apri = true } = {}) {
   if (n.fuori) d.append(el("p", { class: "piccolo" }, "Non è nell'albero" + (n.padre.livello ? `: il gruppo più vicino è ${titolo(n.padre)}.` : ".")));
   (t.testo || (s ? "" : "Wikipedia in italiano non ha una voce su questo gruppo.")).split("\n").filter(Boolean).forEach(p => d.append(el("p", {}, p)));
   if (!s) d.append(el("div", { class: "azioni" },
-    !n.fuori && el("button", { class: "tasto", onclick: () => apriAltre(n.nome) }, "Cerca altre specie qui"),
+    !n.fuori && !ANTEPRIMA && el("button", { class: "tasto", onclick: () => apriAltre(n.nome) }, "Cerca altre specie qui"),
     t.url && el("a", { href: t.url, target: "_blank", rel: "noopener" }, "Leggi su Wikipedia")));
 
   const vai = (nodo, ...dentro) => el("li", {}, el("button", { onclick: () => scegli(nodo.id) }, dentro));
@@ -599,7 +600,7 @@ function suggerisci() {
   if (!q) return chiudiEsiti();
   const trovati = cercaLocale(q);
   const locali = trovati.map(n => ({ dentro: [foto(n), nomi(n), el("small", {}, rango(n))], fai: () => { finisciRicerca(); scegli(n.id); } }));
-  if (q.length > 1) locali.push({ classe: "live", dentro: [`Cerca «${q}» su Wikipedia`], fai: () => cercaLive(q) });
+  if (q.length > 1 && !ANTEPRIMA) locali.push({ classe: "live", dentro: [`Cerca «${q}» su Wikipedia`], fai: () => cercaLive(q) });
   mostraEsiti(locali, trovati.length ? null : "Nessun risultato nella raccolta.");
 }
 function finisciRicerca() { $("cerca").value = ""; chiudiEsiti(); $("cerca").blur(); }

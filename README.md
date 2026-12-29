@@ -5,6 +5,11 @@
 An animal tree of life with a local AI chat that answers only from Italian Wikipedia and cites its sources.
 The interface and the content are in Italian.
 
+### ▶ [Try the preview in your browser](https://giovannibolla.github.io/WikiFauna/)
+
+The tree, the cards, the comparison and the quiz work as in the app. The chat replays 15 answers recorded from the real
+app, with their sources: to ask your own questions, install it.
+
 > [!IMPORTANT]
 > **Chat with the AI even offline.** Once the setup has downloaded everything, no internet connection is needed: the
 > model, the articles and the search all run on your PC.
@@ -65,6 +70,7 @@ on `127.0.0.1`; the page is plain HTML, CSS and JavaScript.
 | `wikichat/` | Download, cleaning, indexing, search, chat, server |
 | `biologia/` | Tree data and Wikipedia species parser |
 | `web/` | The page |
+| `anteprima/` | The online preview: sample questions, recorded answers and the scripts that replace the server |
 | `tests/` | Tests, with no network and no model needed |
 
 The [Italian README](README.it.md) covers settings, rebuilding the data and tests.

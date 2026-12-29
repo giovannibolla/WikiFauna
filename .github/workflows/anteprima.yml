@@ -1,0 +1,40 @@
+# Pubblica l'anteprima su GitHub Pages: la pagina dell'app con risposte registrate, senza server.
+name: Anteprima
+
+on:
+  push:
+    branches: [main]
+    paths: ["web/**", "anteprima/**", "wikichat/**", "biologia/**", "docs/wikifauna.jpg", "requirements.txt", ".github/workflows/anteprima.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  pubblica:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      # Testi e foto non stanno nel repository: si prendono dalla Release, controllandone l'impronta.
+      - run: python -c "from wikichat.installa import installa_dati; installa_dati()"
+      - run: python -m wikichat.anteprima
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: anteprima/sito
+      - id: pages
+        uses: actions/deploy-pages@v5

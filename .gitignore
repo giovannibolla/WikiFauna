@@ -4,3 +4,4 @@ models/
 release/
 __pycache__/
 .pytest_cache/
+anteprima/sito/
