@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Parentele animali</title>
+<title>WikiFauna</title>
 <script>try { const t = localStorage.getItem("tema"); if (t) document.documentElement.dataset.tema = t; } catch {}</script>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' fill='none' stroke='%23d1421f' stroke-width='3' stroke-linecap='round'><path d='M4 16h8M12 16c5 0 3-9 8-9h8M12 16c5 0 3 9 8 9h8M12 16h16'/></svg>">
 <link rel="stylesheet" href="/static/style.css">
@@ -11,7 +11,7 @@
 </head>
 <body>
 <header class="barra">
-  <h1>Parentele animali</h1>
+  <h1>WikiFauna</h1>
   <div class="ricerca">
     <input id="cerca" type="search" placeholder="Cerca un animale o un gruppo" autocomplete="off" spellcheck="false"
       role="combobox" aria-label="Cerca un animale o un gruppo" aria-expanded="false" aria-controls="esiti" aria-autocomplete="list">
@@ -28,7 +28,7 @@
     <div id="confronto" class="confronto" aria-live="polite" hidden></div>
     <div id="scorri" class="scorri" tabindex="-1">
       <div id="testata" class="testata" aria-hidden="true"></div>
-      <div id="mondo" class="mondo"><div id="palco" class="palco">
+      <div id="mondo" class="mondo"><div id="colonne" aria-hidden="true"></div><div id="palco" class="palco">
         <svg id="rami" aria-hidden="true"></svg><div id="nodi"></div>
       </div><div id="etichette" aria-hidden="true"></div></div>
       <div id="vuoto" class="vuoto" hidden><p>Nessun animale corrisponde a questi filtri.</p>
@@ -75,7 +75,11 @@
         <div class="coppia-tasti">
           <button id="espandi" class="tasto">Espandi tutto</button>
           <button id="comprimi" class="tasto">Comprimi</button>
-          <button id="righe" class="tasto" aria-pressed="true">Righe tratteggiate</button>
+        </div>
+        <h2>Righe tratteggiate</h2>
+        <div class="coppia-tasti">
+          <button id="righe" class="tasto" aria-pressed="true">Tra i rami</button>
+          <button id="righe-livelli" class="tasto" aria-pressed="true">Tra i livelli</button>
         </div>
         <h2>Zoom</h2>
         <div class="zoom" role="group" aria-label="Zoom">

@@ -107,7 +107,7 @@ main { flex: 1; min-height: 0; display: flex; position: relative; }
 .scorri.trascina { cursor: grabbing; user-select: none; }
 .testata { position: sticky; top: 0; z-index: 5; height: 34px; min-width: 100%; background: var(--fondo); border-bottom: 1px solid var(--bordo); }
 .testata span { position: absolute; top: 6px; font-size: 13px; font-weight: 600; color: var(--smorzato); }
-.mondo { position: relative; }
+.mondo { position: relative; min-height: calc(100% - 34px); }       /* mai più basso della finestra: le righe tra i livelli arrivano in fondo */
 .palco { position: absolute; transform-origin: 0 0; }
 #rami { position: absolute; inset: 0; overflow: visible; pointer-events: none; }
 #rami path { fill: none; stroke: var(--ramo); stroke-width: 1.5; }
@@ -175,6 +175,11 @@ dt { color: var(--smorzato); } dd { margin: 0; }
 .avviso { position: fixed; left: 50%; bottom: 74px; transform: translateX(-50%); z-index: 60; max-width: min(92vw, 520px); padding: 10px 18px;
   background: var(--testo); color: var(--piano); border-radius: 8px; box-shadow: var(--ombra); }
 
+/* Righe tratteggiate tra un livello e l'altro, dietro ai rami */
+#colonne { position: absolute; inset: 0; pointer-events: none; }
+#colonne span { position: absolute; top: 0; bottom: 0; width: 1px; opacity: .6;
+  background: repeating-linear-gradient(var(--smorzato) 0 6px, transparent 6px 11px); }
+
 /* Righe tratteggiate tra un ramo e l'altro */
 #rami line { stroke: var(--smorzato); stroke-width: 1; stroke-dasharray: 6 5; opacity: .85; vector-effect: non-scaling-stroke; }
 #rami.senza-righe line { display: none; }
@@ -196,7 +201,6 @@ dt { color: var(--smorzato); } dd { margin: 0; }
 .tasto svg { display: block; width: 18px; height: 18px; margin: auto; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
 .tasto[aria-pressed=true], .tasto[aria-expanded=true] { background: var(--testo); border-color: var(--testo); color: var(--piano); }
 #tema { display: flex; align-items: center; gap: 8px; }
-#righe { grid-column: 1 / -1; }
 .dentro .azioni { gap: 8px; }
 .dentro .azioni .tasto { flex: 1 1 auto; padding: 0 9px; font-size: 14px; }
 .dentro .azioni a { flex: 1 0 100%; }

@@ -7,7 +7,7 @@ const app = testo => el("a", { href: APP, target: "_blank", rel: "noopener" }, t
 
 const elenco = el("div", { class: "proposte", role: "group", "aria-label": "Domande di esempio" });
 const nota = el("p", { class: "piccolo nota-esempi" });
-vuota.replaceChildren("Questa è una simulazione di come risponde l'AI: scegli una domanda. Per provarla davvero, anche offline, ", app("scarica e installa il progetto"), ".");
+vuota.replaceChildren("Questa è una simulazione di come risponderebbe l'AI: per provarla davvero, in locale ed offline, ", app("scarica e installa il progetto"), ".");
 
 function proponi(esempi) {
   const restano = esempi.filter(e => !fatte.has(e.domanda));

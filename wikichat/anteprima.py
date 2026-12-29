@@ -32,7 +32,7 @@ def sostituisci(testo: str, vecchio: str, nuovo: str) -> str:
 
 
 def pagina(html: str) -> str:
-    html = sostituisci(html, "<title>Parentele animali</title>", TESTA)
+    html = sostituisci(html, "<title>WikiFauna</title>", TESTA)
     html = sostituisci(html, "</head>", '<link rel="stylesheet" href="/static/anteprima.css">\n</head>')
     # Prima di app.js, che appena caricato chiede gia' i dati.
     html = sostituisci(html, '<script src="/static/app.js">', '<script src="/static/anteprima.js"></script>\n<script src="/static/app.js">')

@@ -36,7 +36,7 @@ const ricorda = {                // preferenze del browser; senza localStorage v
   scrivi(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} },
 };
 const lista = new Set(ricorda.leggi("lista", []));      // id delle specie
-let evidenziaLista = ricorda.leggi("evidenzia", true), righe = ricorda.leggi("righe", true);
+let evidenziaLista = ricorda.leggi("evidenzia", true), righe = ricorda.leggi("righe", true), righeLivelli = ricorda.leggi("righeLivelli", true);
 let inScheda = null;             // specie mostrata nella scheda
 
 const $ = id => document.getElementById(id);
@@ -211,7 +211,10 @@ function misura() {
   $("cento").textContent = Math.max(1, Math.round(zoom * 100)) + "%";
   $("stato-vista").textContent = `da ${LIVELLI[mondo.da]} · ${$("cento").textContent}`;
   // Da molto lontano le intestazioni si sovrapporrebbero.
-  $("testata").replaceChildren(...(PASSO_X * scalaX() < 64 ? [] : LIVELLI.slice(mondo.da)).map((l, i) => el("span", { style: `left:${(MARGINE + i * PASSO_X) * scalaX()}px` }, l)));
+  const colonne = PASSO_X * scalaX() < 64 ? [] : LIVELLI.slice(mondo.da);
+  $("testata").replaceChildren(...colonne.map((l, i) => el("span", { style: `left:${(MARGINE + i * PASSO_X) * scalaX()}px` }, l)));
+  // Una riga verticale a metà dello spazio tra due livelli.
+  $("colonne").replaceChildren(...colonne.slice(1).map((_, i) => el("span", { style: `left:${(MARGINE + (i + 1) * PASSO_X - (PASSO_X - LARGO) / 2) * scalaX()}px` })));
   // Nella panoramica i nodi sono sagome: si scrive il nome solo dove il ramo è abbastanza alto da contenerlo.
   $("etichette").replaceChildren(...(zoomX == null ? [] : mondo.elenco.filter(n => n.righe * PASSO_Y * zoom >= 17).map(n =>
     el("span", { style: `left:${n.x * zoomX}px;top:${(n.y + ALTO / 2) * zoom}px;max-width:${LARGO * zoomX}px` }, titolo(n)))));
@@ -745,8 +748,11 @@ $("apri-confronto").onclick = () => {
 function mostraRighe() {
   $("rami").classList.toggle("senza-righe", !righe);
   $("righe").setAttribute("aria-pressed", String(righe));
+  $("colonne").hidden = !righeLivelli;
+  $("righe-livelli").setAttribute("aria-pressed", String(righeLivelli));
 }
 $("righe").onclick = () => { righe = !righe; ricorda.scrivi("righe", righe); mostraRighe(); };
+$("righe-livelli").onclick = () => { righeLivelli = !righeLivelli; ricorda.scrivi("righeLivelli", righeLivelli); mostraRighe(); };
 mostraRighe();
 
 const TEMI = [["", "Originale"], ["nero", "Nero"], ["bianco", "Bianco"]];
