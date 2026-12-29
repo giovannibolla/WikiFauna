@@ -11,13 +11,6 @@ questo PC e cita le fonti.
 Il pulsante apre l'anteprima online. Albero, card, confronto e quiz funzionano come nell'app. La chat ripete 15 risposte registrate dall'app vera, con le
 loro fonti: per fare le tue domande, installala.
 
-> [!IMPORTANT]
-> **Puoi chattare con l'AI anche offline.** Una volta scaricato tutto con la preparazione, internet non serve più:
-> modello, voci e ricerca funzionano sul tuo PC. La rete serve solo per cercare altre specie e scaricare nuove foto.
->
-> **Non serve una GPU dedicata.** Testato su un portatile con processore Intel Core i3 di 11ª generazione (i3-1115G4),
-> 8 GB di RAM e senza GPU dedicata: le risposte arrivano di solito in 5-20 secondi.
-
 ![L'albero, la chat e la card dell'animale di cui si parla](docs/wikifauna.jpg)
 
 ## Schermate
@@ -37,6 +30,13 @@ loro fonti: per fare le tue domande, installala.
 **Tre temi**: originale, nero e bianco.
 
 ![Tema nero con la card della volpe rossa e il suo ramo nell'albero](docs/tema-nero.jpg)
+
+> [!IMPORTANT]
+> **Puoi chattare con l'AI anche offline.** Una volta scaricato tutto con la preparazione, internet non serve più:
+> modello, voci e ricerca funzionano sul tuo PC. La rete serve solo per cercare altre specie e scaricare nuove foto.
+>
+> **Non serve una GPU dedicata.** Testato su un portatile con processore Intel Core i3 di 11ª generazione (i3-1115G4),
+> 8 GB di RAM e senza GPU dedicata: le risposte arrivano di solito in 5-20 secondi.
 
 ## Uso
 

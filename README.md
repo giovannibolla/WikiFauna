@@ -11,19 +11,19 @@ The interface and the content are in Italian.
 The button opens the online preview. The tree, the cards, the comparison and the quiz work as in the app. The chat replays 15 answers recorded from the real
 app, with their sources: to ask your own questions, install it.
 
-> [!IMPORTANT]
-> **Chat with the AI even offline.** Once the setup has downloaded everything, no internet connection is needed: the
-> model, the articles and the search all run on your PC.
->
-> **No dedicated GPU needed.** Tested on a laptop with an 11th-generation Intel Core i3 (i3-1115G4), 8 GB of RAM and no
-> dedicated GPU: answers usually take 5 to 20 seconds.
-
 ![The tree, the chat and the card of the animal being discussed](docs/wikifauna.jpg)
 
 | | |
 |---|---|
 | ![Cheetah speed answer with the cited passage highlighted in the article](docs/fonte.jpg)<br>Every citation opens the full article at the passage used | ![Black theme with the red fox card and its branch in the tree](docs/tema-nero.jpg)<br>Three themes: original, black and white |
 | ![Comparison between a bottlenose dolphin and a great white shark](docs/confronto.jpg)<br>Compare two animals to see where their branches split | ![Quiz question asking which photo shows a sparrowhawk](docs/quiz.jpg)<br>Quiz by group, relationships or conservation status |
+
+> [!IMPORTANT]
+> **Chat with the AI even offline.** Once the setup has downloaded everything, no internet connection is needed: the
+> model, the articles and the search all run on your PC.
+>
+> **No dedicated GPU needed.** Tested on a laptop with an 11th-generation Intel Core i3 (i3-1115G4), 8 GB of RAM and no
+> dedicated GPU: answers usually take 5 to 20 seconds.
 
 ## Features
 
