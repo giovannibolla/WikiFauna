@@ -97,6 +97,7 @@ main { flex: 1; min-height: 0; display: flex; position: relative; }
 .scelta { display: flex; align-items: center; gap: 8px; padding: 3px 0; cursor: pointer; }
 .scelta input { width: 16px; height: 16px; margin: 0; accent-color: var(--accento); }
 .scelta .n { margin-left: auto; color: var(--smorzato); font-size: 13px; font-variant-numeric: tabular-nums; }
+.scelta.tutti { margin-bottom: 4px; padding-bottom: 8px; border-bottom: 1px solid var(--bordo); font-weight: 600; }
 .scelta.zero { color: var(--smorzato); }
 .nota-filtro { margin: 8px 0 0; color: var(--smorzato); font-size: 13px; line-height: 1.4; }
 

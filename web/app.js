@@ -25,7 +25,7 @@ const FILTRI = [
 /* ---------------------------------------------------------------- stato */
 let dati, perId = new Map(), radice, nodi = new Map(), nodiTutti = new Map();
 const aperti = new Set(innerWidth > 760 ? ["0:Animalia", "1:Chordata"] : ["0:Animalia"]);
-const attivi = Object.fromEntries(FILTRI.map(f => [f.id, new Set()]));
+const tolti = Object.fromEntries(FILTRI.map(f => [f.id, new Set()]));     // voci senza spunta: all'inizio si vede tutto
 let partenza = 0, scelto = null;
 let zoom = 1, zoomX = null;       // zoomX: scala orizzontale propria, solo nella panoramica di "Adatta"
 let adattato = false;
@@ -121,8 +121,8 @@ function nomi(n) {
     : el("span", { class: "due" }, el("b", {}, titolo(n)), el(corsivo, { class: "lat" }, l));
 }
 
-const passa = (s, tranne) => FILTRI.every(f => f.id === tranne || !attivi[f.id].size || f.valori(s).some(v => attivi[f.id].has(v)));
-const filtrando = () => FILTRI.some(f => attivi[f.id].size);
+const passa = (s, tranne) => FILTRI.every(f => f.id === tranne || f.valori(s).some(v => !tolti[f.id].has(v)));
+const filtrando = () => FILTRI.some(f => tolti[f.id].size);
 
 function ricalcola() {
   const doppio = confronto?.b;
@@ -299,13 +299,19 @@ function disegnaFiltri(quanti) {
   for (const f of FILTRI) {
     const conta = new Map(), pannello = $("filtro-" + f.id), scorrimento = pannello.scrollTop;
     for (const s of dati.specie) if (passa(s, f.id)) for (const v of f.valori(s)) conta.set(v, (conta.get(v) || 0) + 1);
-    const esistenti = new Set(dati.specie.flatMap(f.valori)), attivo = attivi[f.id];
+    const esistenti = new Set(dati.specie.flatMap(f.valori)), voci = f.ordine.filter(v => esistenti.has(v)), tolte = tolti[f.id];
+    const scelte = voci.filter(v => !tolte.has(v)).length;
     document.querySelector(`[data-menu="filtro-${f.id}"]`).replaceChildren(f.breve || f.titolo,
-      ...(attivo.size ? [el("span", { class: "attivi" }, String(attivo.size))] : []), el("span", { class: "freccia", "aria-hidden": "true" }));
-    pannello.replaceChildren(el("h2", {}, f.titolo),
-      ...f.ordine.filter(v => esistenti.has(v)).map(v => el("label", { class: "scelta" + (conta.get(v) ? "" : " zero") },
-        el("input", { type: "checkbox", checked: attivo.has(v), "data-chiave": f.id + v, onchange: e => {
-          e.target.checked ? attivo.add(v) : attivo.delete(v);
+      ...(tolte.size ? [el("span", { class: "attivi" }, String(scelte))] : []), el("span", { class: "freccia", "aria-hidden": "true" }));
+    const tutti = el("input", { type: "checkbox", checked: !tolte.size, "data-chiave": f.id + ":tutti", onchange: () => {
+      scelte === voci.length ? voci.forEach(v => tolte.add(v)) : tolte.clear();
+      filtraEApri();
+    } });
+    tutti.indeterminate = scelte > 0 && scelte < voci.length;
+    pannello.replaceChildren(el("h2", {}, f.titolo), el("label", { class: "scelta tutti" }, tutti, "Tutti"),
+      ...voci.map(v => el("label", { class: "scelta" + (conta.get(v) ? "" : " zero") },
+        el("input", { type: "checkbox", checked: !tolte.has(v), "data-chiave": f.id + v, onchange: e => {
+          e.target.checked ? tolte.delete(v) : tolte.add(v);
           filtraEApri();
         } }), f.etichetta ? f.etichetta(v) : v, el("span", { class: "n" }, String(conta.get(v) || 0)))),
       ...(f.dedotto ? [el("p", { class: "nota-filtro" }, "Dedotta automaticamente dal testo di Wikipedia: può contenere imprecisioni.")] : []));
@@ -325,7 +331,7 @@ function filtraEApri() {
 }
 
 function azzeraFiltri() {
-  FILTRI.forEach(f => attivi[f.id].clear());
+  FILTRI.forEach(f => tolti[f.id].clear());
   ricalcola();
 }
 

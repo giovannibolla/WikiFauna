@@ -5,12 +5,9 @@ const APP = "https://github.com/giovannibolla/WikiFauna";
 const messaggi = $("chat-messaggi"), modulo = $("chat-modulo"), vuota = $("chat-vuota"), fatte = new Set();
 const app = testo => el("a", { href: APP, target: "_blank", rel: "noopener" }, testo);
 
-document.body.prepend(el("p", { class: "fascia" }, el("span", {}, el("b", {}, "Anteprima di WikiFauna."), " La chat mostra risposte registrate."), " ",
-  app("Installa l'app per fare le tue domande")));
-
 const elenco = el("div", { class: "proposte", role: "group", "aria-label": "Domande di esempio" });
 const nota = el("p", { class: "piccolo nota-esempi" });
-vuota.textContent = "Scegli una domanda: vedrai la risposta che l'AI ha dato davvero sul PC di prova, con le sue fonti. Nell'app installata scrivi quello che vuoi, anche offline.";
+vuota.replaceChildren("Questa è una simulazione di come risponde l'AI: scegli una domanda. Per provarla davvero, anche offline, ", app("scarica e installa il progetto"), ".");
 
 function proponi(esempi) {
   const restano = esempi.filter(e => !fatte.has(e.domanda));
@@ -30,7 +27,7 @@ function chiediEsempio(e, esempi) {
     osserva.disconnect();
     setTimeout(() => {                     // dopo che chat.js ha aggiunto fonti e card
       if (!messaggi.querySelector(".risposta")) return;      // nel frattempo si è premuto "Nuova chat"
-      nota.textContent = `Risposta registrata e non ritoccata. Sul PC di prova ha richiesto ${e.secondi} secondi.`;
+      nota.replaceChildren(`Risposta registrata: sul PC di prova ha richiesto ${e.secondi} secondi. Per fare le tue domande, `, app("installa il progetto"), ".");
       messaggi.append(nota);
       proponi(esempi);
     });

@@ -1,7 +1,6 @@
-/* Solo per l'anteprima online: fascia in alto e domande da scegliere al posto del campo di testo. */
-.fascia { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 8px; margin: 0; padding: 6px 16px; background: var(--testo); color: var(--piano); font-size: 14px; text-align: center; }
-.fascia a { color: inherit; font-weight: 600; }
+/* Solo per l'anteprima online: domande da scegliere al posto del campo di testo. */
 #chat-modulo { display: none; }
 .proposte { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
 .proposte .tasto { max-width: 100%; height: auto; min-height: 34px; padding: 5px 12px; font-size: 14px; text-align: left; white-space: normal; }
 .nota-esempi { margin: 14px 0 0; }
+#chat-vuota a, .nota-esempi a { color: var(--secondo); }
