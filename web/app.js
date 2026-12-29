@@ -36,7 +36,7 @@ const ricorda = {                // preferenze del browser; senza localStorage v
   scrivi(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} },
 };
 const lista = new Set(ricorda.leggi("lista", []));      // id delle specie
-let evidenziaLista = ricorda.leggi("evidenzia", true), righe = ricorda.leggi("righe", true), righeLivelli = ricorda.leggi("righeLivelli", true);
+let evidenziaLista = ricorda.leggi("evidenzia", true), righe = ricorda.leggi("righe", false), righeLivelli = ricorda.leggi("righeLivelli", false);
 let inScheda = null;             // specie mostrata nella scheda
 
 const $ = id => document.getElementById(id);
