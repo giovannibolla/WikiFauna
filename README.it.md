@@ -5,11 +5,10 @@
   <a href="https://giovannibolla.github.io/WikiFauna/"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/apri-scuro.svg"><img src="docs/apri-chiaro.svg" height="38" alt="Apri WikiFauna"></picture></a>
 </p>
 
-Albero delle parentele animali con una chat locale, che risponde solo con le voci di Wikipedia in italiano salvate su
-questo PC e cita le fonti.
-
-Il pulsante apre l'anteprima online. Albero, card, confronto e quiz funzionano come nell'app. La chat ripete 15 risposte registrate dall'app vera, con le
-loro fonti: per fare le tue domande, installala.
+WikiFauna è un albero delle parentele animali con una chat AI che funziona in locale, sul tuo PC: l'intelligenza
+artificiale risponde solo con le voci di Wikipedia in italiano e cita le fonti. Il pulsante apre l'anteprima online:
+albero, card, confronto e quiz funzionano come nell'app, mentre la chat mostra 15 risposte dell'AI già registrate. Per
+farle le tue domande, installa il progetto.
 
 ![L'albero, la chat e la card dell'animale di cui si parla](docs/wikifauna.jpg)
 

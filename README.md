@@ -5,11 +5,10 @@
   <a href="https://giovannibolla.github.io/WikiFauna/"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/open-scuro.svg"><img src="docs/open-chiaro.svg" height="38" alt="Open WikiFauna"></picture></a>
 </p>
 
-An animal tree of life with a local AI chat that answers only from Italian Wikipedia and cites its sources.
+WikiFauna is an animal tree of life with an AI chat that runs locally, on your PC: the AI answers only from Italian
+Wikipedia and cites its sources. The button opens the online preview: the tree, the cards, the comparison and the quiz
+work as in the app, while the chat shows 15 pre-recorded AI answers. To ask it your own questions, install the project.
 The interface and the content are in Italian.
-
-The button opens the online preview. The tree, the cards, the comparison and the quiz work as in the app. The chat replays 15 answers recorded from the real
-app, with their sources: to ask your own questions, install it.
 
 ![The tree, the chat and the card of the animal being discussed](docs/wikifauna.jpg)
 
