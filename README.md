@@ -3,7 +3,14 @@
 [Italiano](README.it.md)
 
 An animal tree of life with a local AI chat that answers only from Italian Wikipedia and cites its sources.
-After setup it works offline. The interface and the content are in Italian.
+The interface and the content are in Italian.
+
+> [!IMPORTANT]
+> **Chat with the AI even offline.** Once the setup has downloaded everything, no internet connection is needed: the
+> model, the articles and the search all run on your PC.
+>
+> **No dedicated GPU needed.** Tested on a laptop with an 11th-generation Intel Core i3 (i3-1115G4), 8 GB of RAM and no
+> dedicated GPU: answers usually take 5 to 20 seconds.
 
 ![The tree, the chat and the card of the animal being discussed](docs/wikifauna.jpg)
 
@@ -46,8 +53,6 @@ ollama pull gemma4:e2b
 2. Double-click `prepara.bat`. It installs the libraries and downloads the search model, the texts and the photos
    (about 500 MB to download, 1 GB on disk). You can stop it and run it again: it resumes.
 3. Double-click `avvia.bat`. The page opens in the browser and Ollama starts by itself if it is not running.
-
-It was built and tested on a dual-core laptop with 8 GB of RAM and no GPU, where answers usually take 5 to 20 seconds.
 
 ## How it works
 

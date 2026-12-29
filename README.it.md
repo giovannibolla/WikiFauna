@@ -4,7 +4,13 @@
 
 Albero delle parentele animali con una chat locale, che risponde solo con le voci di Wikipedia in italiano salvate su
 questo PC e cita le fonti.
-Dopo la preparazione funziona senza internet, che serve solo per cercare altre specie e scaricare nuove foto.
+
+> [!IMPORTANT]
+> **Puoi chattare con l'AI anche offline.** Una volta scaricato tutto con la preparazione, internet non serve più:
+> modello, voci e ricerca funzionano sul tuo PC. La rete serve solo per cercare altre specie e scaricare nuove foto.
+>
+> **Non serve una GPU dedicata.** Testato su un portatile con processore Intel Core i3 di 11ª generazione (i3-1115G4),
+> 8 GB di RAM e senza GPU dedicata: le risposte arrivano di solito in 5-20 secondi.
 
 ![L'albero, la chat e la card dell'animale di cui si parla](docs/wikifauna.jpg)
 
