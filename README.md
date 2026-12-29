@@ -1,13 +1,14 @@
 # WikiFauna
 
-[Italiano](README.it.md)
+<p>
+  <a href="README.it.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/italiano-scuro.svg"><img align="right" src="docs/italiano-chiaro.svg" height="38" alt="Italiano"></picture></a>
+  <a href="https://giovannibolla.github.io/WikiFauna/"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/open-scuro.svg"><img src="docs/open-chiaro.svg" height="38" alt="Open WikiFauna"></picture></a>
+</p>
 
 An animal tree of life with a local AI chat that answers only from Italian Wikipedia and cites its sources.
 The interface and the content are in Italian.
 
-### ▶ [Try the preview in your browser](https://giovannibolla.github.io/WikiFauna/)
-
-The tree, the cards, the comparison and the quiz work as in the app. The chat replays 15 answers recorded from the real
+The button opens the online preview. The tree, the cards, the comparison and the quiz work as in the app. The chat replays 15 answers recorded from the real
 app, with their sources: to ask your own questions, install it.
 
 > [!IMPORTANT]
@@ -19,6 +20,11 @@ app, with their sources: to ask your own questions, install it.
 
 ![The tree, the chat and the card of the animal being discussed](docs/wikifauna.jpg)
 
+| | |
+|---|---|
+| ![Cheetah speed answer with the cited passage highlighted in the article](docs/fonte.jpg)<br>Every citation opens the full article at the passage used | ![Black theme with the red fox card and its branch in the tree](docs/tema-nero.jpg)<br>Three themes: original, black and white |
+| ![Comparison between a bottlenose dolphin and a great white shark](docs/confronto.jpg)<br>Compare two animals to see where their branches split | ![Quiz question asking which photo shows a sparrowhawk](docs/quiz.jpg)<br>Quiz by group, relationships or conservation status |
+
 ## Features
 
 - **Tree**: 1,010 species with photos, from kingdom to species, with filters, comparison, a quiz and a personal list.
@@ -28,24 +34,6 @@ app, with their sources: to ask your own questions, install it.
 - **More animals**: a species missing from the tree gets a card built from the offline data, and can be added to the tree.
 
 Internet is only needed for setup, for searching new species on Wikipedia and for downloading their photos.
-
-## Screenshots
-
-**Every answer can be checked.** Click a citation and the full article opens at the passage that was used.
-
-![Cheetah speed answer with the cited passage highlighted in the article](docs/fonte.jpg)
-
-**Compare two animals** to see where their branches split: a dolphin and a great white shark share only the phylum.
-
-![Comparison between a bottlenose dolphin and a great white shark](docs/confronto.jpg)
-
-**Quiz** by group, relationships or conservation status.
-
-![Quiz question asking which photo shows a sparrowhawk](docs/quiz.jpg)
-
-**Three themes**: original, black and white.
-
-![Black theme with the red fox card and its branch in the tree](docs/tema-nero.jpg)
 
 ## Setup (Windows)
 

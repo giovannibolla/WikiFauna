@@ -1,13 +1,14 @@
 # WikiFauna
 
-[English](README.md)
+<p>
+  <a href="README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/english-scuro.svg"><img align="right" src="docs/english-chiaro.svg" height="38" alt="English"></picture></a>
+  <a href="https://giovannibolla.github.io/WikiFauna/"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/apri-scuro.svg"><img src="docs/apri-chiaro.svg" height="38" alt="Apri WikiFauna"></picture></a>
+</p>
 
 Albero delle parentele animali con una chat locale, che risponde solo con le voci di Wikipedia in italiano salvate su
 questo PC e cita le fonti.
 
-### ▶ [Prova l'anteprima nel browser](https://giovannibolla.github.io/WikiFauna/)
-
-Albero, card, confronto e quiz funzionano come nell'app. La chat ripete 15 risposte registrate dall'app vera, con le
+Il pulsante apre l'anteprima online. Albero, card, confronto e quiz funzionano come nell'app. La chat ripete 15 risposte registrate dall'app vera, con le
 loro fonti: per fare le tue domande, installala.
 
 > [!IMPORTANT]
